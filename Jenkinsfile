@@ -83,7 +83,9 @@ spec:
           sh '''
             set -eu
             TAG="jenkins-${GIT_COMMIT}"
+            set +x
             export NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY="$(tr -d "\r\n" < /shared/clerk-pk)"
+            set -x
             /kaniko/executor \
               --context="${WORKSPACE}" \
               --dockerfile="${WORKSPACE}/Dockerfile" \
