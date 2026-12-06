@@ -35,7 +35,7 @@ spec:
         requests: {cpu: "50m", memory: "128Mi"}
         limits: {cpu: "500m", memory: "256Mi"}
     - name: kubectl
-      image: bitnami/kubectl:1.33
+      image: bitnamilegacy/kubectl:1.33.4
       command: ["sleep", "infinity"]
       volumeMounts: [{name: shared, mountPath: /shared}]
       resources:
