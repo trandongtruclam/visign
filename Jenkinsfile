@@ -25,8 +25,8 @@ spec:
       command: ["sleep", "infinity"]
       volumeMounts: [{name: shared, mountPath: /shared}]
       resources:
-        requests: {cpu: "250m", memory: "768Mi"}
-        limits: {cpu: "1", memory: "2Gi"}
+        requests: {cpu: "250m", memory: "2Gi"}
+        limits: {cpu: "1", memory: "4Gi"}
     - name: aws
       image: public.ecr.aws/aws-cli/aws-cli:2.22.35
       command: ["sleep", "infinity"]
