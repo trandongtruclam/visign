@@ -116,7 +116,7 @@ spec:
         container("kubectl") {
           sh '''
             set -eu
-            DIGEST="$(cat /shared/digest)"
+            DIGEST="$(tr -d '\r\n' < /shared/digest)"
             kubectl set image deployment/web \
               "web=${REGISTRY}/${IMAGE}@${DIGEST}" -n visign
             kubectl rollout status deployment/web -n visign --timeout=180s
