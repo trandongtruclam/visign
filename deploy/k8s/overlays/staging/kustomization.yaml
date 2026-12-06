@@ -10,7 +10,7 @@ resources:
 images:
   - name: visign-web
     newName: 121728644258.dkr.ecr.ap-southeast-2.amazonaws.com/visign-web
-    digest: sha256:390fcd4eee7fce9f3902d1733ed0c8dc8b8734c0337540053544703b00661437
+    digest: sha256:6d262e2d836568658bc397b0f918f1c4eae281e6a56ca9334127a185c7604a7d
   - name: visign-model
     newName: 121728644258.dkr.ecr.ap-southeast-2.amazonaws.com/visign-model
     digest: sha256:918fa1fa54e1371d5432ddc790bb566ebfa482f22d9c402fa046386629ad10c2

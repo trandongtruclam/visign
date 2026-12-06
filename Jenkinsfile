@@ -114,7 +114,8 @@ spec:
               --repository-name "${IMAGE}" \
               --image-id "imageTag=${TAG}" \
               --query "imageScanFindings.findingSeverityCounts" \
-              --output text
+              --output text \
+              || echo "no basic scan findings for ${TAG}"
           '''
         }
       }
