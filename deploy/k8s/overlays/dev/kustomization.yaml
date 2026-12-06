@@ -1,0 +1,13 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: visign-dev
+resources:
+  - namespace.yaml
+  - ../../base
+images:
+  - {name: visign-model, newName: visign-model, newTag: local}
+  - {name: visign-web, newName: visign-web, newTag: local}
+patches:
+  - target: {kind: Deployment, name: model-api}
+    patch: |-
+      - {op: replace, path: /spec/replicas, value: 1}

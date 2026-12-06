@@ -59,11 +59,12 @@ export async function POST(req: NextRequest) {
     let typePerformanceText = "";
     if (metrics.typePerformance) {
       typePerformanceText = "\n\nPerformance by Challenge Type:\n";
-      Object.entries(metrics.typePerformance).forEach(([type, data]) => {
+      
+      for (const [type, data] of Object.entries(metrics.typePerformance)) {
         const accuracy = ((data.firstTryCorrect / data.total) * 100).toFixed(1);
         const avgTime = (data.totalTime / data.total).toFixed(0);
         typePerformanceText += `- ${type}: ${data.firstTryCorrect}/${data.total} first-try (${accuracy}%), avg ${avgTime}s per challenge\n`;
-      });
+      }
     }
 
     let progressionText = "";

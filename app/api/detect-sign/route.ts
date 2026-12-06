@@ -1,99 +1,133 @@
+import { randomUUID } from "crypto";
+
 import { NextRequest, NextResponse } from "next/server";
 
 const MODEL_SERVER_URL =
   process.env.MODEL_SERVER_URL || "http://localhost:8000";
+const MODEL_TIMEOUT_MS = Number(process.env.MODEL_TIMEOUT_MS || 15000);
+const MAX_VIDEO_BYTES = Number(process.env.MAX_VIDEO_BYTES || 20 * 1024 * 1024);
+const MIN_CONFIDENCE = Number(process.env.MIN_CONFIDENCE || 50);
+// Random mock results hide outages from users and monitoring; opt-in for local UI work only.
+const MOCK_FALLBACK = process.env.MODEL_MOCK_FALLBACK === "true";
+
+type Prediction = { label: string; probability: number };
+
+// Normalize signs for comparison (remove accents, lowercase, trim)
+const normalizeSign = (sign: string) =>
+  sign
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/đ/g, "d")
+    .trim();
 
 export async function POST(req: NextRequest) {
+  const requestId = req.headers.get("x-request-id") || randomUUID();
   let targetSign = "";
 
   try {
     const formData = await req.formData();
-    const video = formData.get("video") as Blob;
-    targetSign = formData.get("targetSign") as string;
-    const challengeId = formData.get("challengeId") as string;
+    const video = formData.get("video") as Blob | null;
+    targetSign = (formData.get("targetSign") as string) || "";
 
     if (!video || !targetSign) {
       return NextResponse.json(
-        { error: "Missing required fields" },
+        { error: "Missing required fields", requestId },
         { status: 400 }
       );
     }
-
-    console.log(`Analyzing sign detection for: ${targetSign}`);
-    console.log(`Challenge ID: ${challengeId}`);
-    console.log(`Video size: ${video.size} bytes`);
+    if (video.size > MAX_VIDEO_BYTES) {
+      return NextResponse.json(
+        { error: "Video too large", requestId },
+        { status: 413 }
+      );
+    }
 
     // Create FormData for FastAPI server
     const modelFormData = new FormData();
     modelFormData.append("file", video, "video.webm");
 
-    // Call FastAPI model server
     const response = await fetch(`${MODEL_SERVER_URL}/api/predict`, {
       method: "POST",
       body: modelFormData,
+      headers: { "X-Request-ID": requestId },
+      signal: AbortSignal.timeout(MODEL_TIMEOUT_MS),
     });
 
     if (!response.ok) {
-      throw new Error(`Model server error: ${response.statusText}`);
+      // 4xx from the model server = unusable input (too short, no frames...): tell the learner.
+      const status = response.status >= 500 ? 502 : 422;
+      console.warn(
+        JSON.stringify({ requestId, event: "model_error", status: response.status })
+      );
+      return NextResponse.json(
+        { error: "Model could not analyze the video", requestId },
+        { status }
+      );
     }
 
-    const result = await response.json();
-    console.log("Model predictions:", result.predictions);
-
-    // Extract top prediction
+    const result: { predictions: Prediction[]; model_version?: string } =
+      await response.json();
     const topPrediction = result.predictions[0];
-    const detectedSign = topPrediction.label;
-    const confidence = Math.round(topPrediction.probability);
+    const detectedSign = topPrediction?.label ?? "";
+    const confidence = Math.round(topPrediction?.probability ?? 0);
 
-    // Normalize signs for comparison (remove accents, lowercase, trim)
-    const normalizeSign = (sign: string) => {
-      return sign
-        .toLowerCase()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/đ/g, "d")
-        .trim();
-    };
-
-    // Check if detected sign matches target AND has sufficient confidence
+    // Correct only if the detected sign matches the target AND confidence is sufficient.
     const isCorrect =
-      normalizeSign(detectedSign) === normalizeSign(targetSign) ||
-      confidence >= 50; // Require minimum 50% confidence
+      normalizeSign(detectedSign) === normalizeSign(targetSign) &&
+      confidence >= MIN_CONFIDENCE;
+
+    console.log(
+      JSON.stringify({
+        requestId,
+        event: "sign_detected",
+        modelVersion: result.model_version,
+        isCorrect,
+        confidence,
+      })
+    );
 
     return NextResponse.json({
       isCorrect,
       confidence,
       detectedSign,
-      allPredictions: result.predictions, // Include all predictions for debugging
+      modelVersion: result.model_version,
+      requestId,
+      allPredictions: result.predictions,
     });
   } catch (error) {
-    console.error("Error in sign detection:", error);
+    const timedOut = error instanceof Error && error.name === "TimeoutError";
+    console.error(
+      JSON.stringify({
+        requestId,
+        event: timedOut ? "model_timeout" : "model_unavailable",
+        error: error instanceof Error ? error.name : "unknown",
+      })
+    );
 
-    // Fallback to mock if model server is not available
-    console.warn("Model server unavailable, using mock response");
-    const mockResults = {
-      isCorrect: Math.random() > 0.4, // 60% success rate
-      confidence: Math.floor(Math.random() * 30) + 70,
-      detectedSign: targetSign || "Unknown",
-      allPredictions: [
-        { label: targetSign || "Unknown", probability: 75 },
-        { label: "unknown", probability: 25 },
-      ],
-    };
+    if (MOCK_FALLBACK) {
+      return NextResponse.json({
+        isCorrect: Math.random() > 0.4,
+        confidence: Math.floor(Math.random() * 30) + 70,
+        detectedSign: targetSign || "Unknown",
+        mock: true,
+        requestId,
+        allPredictions: [{ label: targetSign || "Unknown", probability: 75 }],
+      });
+    }
 
-    return NextResponse.json(mockResults);
+    return NextResponse.json(
+      {
+        error: timedOut ? "Model server timeout" : "Model server unavailable",
+        requestId,
+      },
+      { status: timedOut ? 504 : 503 }
+    );
   }
 }
 
 /**
- * This API endpoint calls the FastAPI model server running on port 8000.
- *
- * To start the model server:
- * 1. Run: npm run model:start
- * 2. Or manually: cd ../yen-model && uvicorn app:app --reload --port 8000
- *
- * The server processes videos using:
- * - MediaPipe Holistic for landmark extraction
- * - LSTM model for sign classification
- * - Returns top 5 predictions with confidence scores
+ * Calls the FastAPI inference service (ai-model/). Locally:
+ *   cd ai-model && uvicorn app:app --port 8000
+ * In Kubernetes MODEL_SERVER_URL=http://model-api:8000 (Service discovery).
  */

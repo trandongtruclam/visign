@@ -1,0 +1,83 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - namespace.yaml
+  - external-secrets.yaml
+  - service-accounts.yaml
+  - ../../base
+  - hpa.yaml
+  - network-policy.yaml
+images:
+  - name: visign-web
+    newName: 121728644258.dkr.ecr.ap-southeast-2.amazonaws.com/visign-web
+    digest: sha256:390fcd4eee7fce9f3902d1733ed0c8dc8b8734c0337540053544703b00661437
+  - name: visign-model
+    newName: 121728644258.dkr.ecr.ap-southeast-2.amazonaws.com/visign-model
+    digest: sha256:918fa1fa54e1371d5432ddc790bb566ebfa482f22d9c402fa046386629ad10c2
+patches:
+  - target:
+      kind: ServiceAccount
+    path: set-namespace.yaml
+  - target:
+      kind: ConfigMap
+    path: set-namespace.yaml
+  - target:
+      kind: Service
+    path: set-namespace.yaml
+  - target:
+      kind: Deployment
+    path: set-namespace.yaml
+  - target:
+      kind: PodDisruptionBudget
+    path: set-namespace.yaml
+  - target:
+      kind: HorizontalPodAutoscaler
+    path: set-namespace.yaml
+  - target:
+      kind: ExternalSecret
+    path: set-namespace.yaml
+  - target:
+      kind: Ingress
+    path: set-namespace.yaml
+  - target:
+      kind: NetworkPolicy
+    path: set-namespace.yaml
+  - target:
+      group: networking.k8s.io
+      version: v1
+      kind: Ingress
+      name: visign
+    path: ingress-alb-patch.yaml
+  - target:
+      group: networking.k8s.io
+      version: v1
+      kind: NetworkPolicy
+      name: model-api-ingress
+    patch: |-
+      $patch: delete
+      apiVersion: networking.k8s.io/v1
+      kind: NetworkPolicy
+      metadata:
+        name: model-api-ingress
+  - target: {kind: Deployment, name: web}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/serviceAccountName
+        value: web
+      - op: add
+        path: /spec/template/spec/containers/0/env/-
+        value: {name: MODEL_MOCK_FALLBACK, value: "false"}
+  - target: {kind: Deployment, name: model-api}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/serviceAccountName
+        value: model
+      - op: replace
+        path: /spec/template/spec/automountServiceAccountToken
+        value: true
+      - op: add
+        path: /spec/template/spec/containers/0/env
+        value:
+          - {name: HOME, value: /tmp}
+          - {name: TMPDIR, value: /tmp}
+          - {name: CHECKPOINT_PATH, value: /app/artifacts/lstm_150.pt}

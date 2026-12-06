@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Minimal self-contained server for the Docker image (server.js + traced deps).
+  output: "standalone",
   eslint: {
     ignoreDuringBuilds: true,
   },

@@ -1,0 +1,23 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: visign-prod
+resources:
+  - namespace.yaml
+  - ../../base
+# Argo thay tag pending bằng digest Approved. ECR để tag bất biến, không dùng latest.
+images:
+  - name: visign-model
+    newName: 121728644258.dkr.ecr.ap-southeast-2.amazonaws.com/visign-model
+    newTag: pending
+  - name: visign-web
+    newName: 121728644258.dkr.ecr.ap-southeast-2.amazonaws.com/visign-web
+    newTag: pending
+patches:
+  - target: {kind: HorizontalPodAutoscaler, name: model-api}
+    patch: |-
+      - {op: replace, path: /spec/minReplicas, value: 2}
+  - target: {kind: Deployment, name: web}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/containers/0/env/-
+        value: {name: MODEL_MOCK_FALLBACK, value: "false"}

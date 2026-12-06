@@ -1,0 +1,9 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+labels:
+  - pairs: {app.kubernetes.io/part-of: visign}
+resources:
+  - model-api.yaml
+  - web.yaml
+# Secrets are never committed. Create them from your .env:
+#   kubectl -n visign-dev create secret generic web-secrets --from-env-file=.env

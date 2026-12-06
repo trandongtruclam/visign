@@ -1,0 +1,107 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: model-api-config
+data:
+  TARGET_FRAMES: "150"
+  MIN_FRAMES: "10"
+  MAX_FRAMES: "600"
+  MAX_VIDEO_BYTES: "20971520"
+  TOP_K: "5"
+  TORCH_NUM_THREADS: "1"
+  LOG_LEVEL: "INFO"
+  ENABLE_WEB_UI: "false"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: model-api
+  labels: {app: model-api}
+spec:
+  replicas: 2
+  revisionHistoryLimit: 10            # keep old ReplicaSets for `kubectl rollout undo`
+  progressDeadlineSeconds: 180        # a rollout that never becomes Ready is marked failed
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}   # never drop below current capacity
+  selector:
+    matchLabels: {app: model-api}
+  template:
+    metadata:
+      labels: {app: model-api}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8000"
+        prometheus.io/path: /metrics
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 10001, seccompProfile: {type: RuntimeDefault}}
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: model-api
+          image: visign-model:local       # overlay / CD pins an immutable sha tag
+          imagePullPolicy: IfNotPresent
+          ports: [{name: http, containerPort: 8000}]
+          envFrom: [{configMapRef: {name: model-api-config}}]
+          # Initial values; recalibrate from load-test measurements (docs/MLOPS_GUIDE.md, step 7).
+          resources:
+            requests: {cpu: 500m, memory: 768Mi}
+            limits: {cpu: "1", memory: 1536Mi}
+          startupProbe:                   # model load + warmup
+            httpGet: {path: /readyz, port: http}
+            periodSeconds: 2
+            failureThreshold: 60
+          readinessProbe:                 # no traffic until model loaded + warmed up
+            httpGet: {path: /readyz, port: http}
+            periodSeconds: 5
+            failureThreshold: 2
+          livenessProbe:                  # restart a hung process
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          volumeMounts: [{name: tmp, mountPath: /tmp}]   # temp video, deleted after each request
+      volumes:
+        - name: tmp
+          emptyDir: {medium: Memory, sizeLimit: 256Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: model-api
+  labels: {app: model-api}
+spec:
+  selector: {app: model-api}
+  ports: [{name: http, port: 8000, targetPort: http}]
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: model-api
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: model-api}
+  minReplicas: 1
+  maxReplicas: 6
+  metrics:
+    - type: Resource
+      resource: {name: cpu, target: {type: Utilization, averageUtilization: 60}}
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0
+      policies: [{type: Pods, value: 2, periodSeconds: 15}]
+    scaleDown:
+      stabilizationWindowSeconds: 60      # short so scale-in can be measured in experiments
+      policies: [{type: Pods, value: 1, periodSeconds: 30}]
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: model-api
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels: {app: model-api}

@@ -1,0 +1,23 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: jenkins-irsa-check
+  namespace: jenkins
+spec:
+  backoffLimit: 1
+  ttlSecondsAfterFinished: 600
+  template:
+    spec:
+      serviceAccountName: jenkins
+      restartPolicy: Never
+      containers:
+        - name: aws
+          image: public.ecr.aws/aws-cli/aws-cli:2.22.35
+          command: ["bash", "-lc"]
+          args:
+            - |
+              set -eu
+              aws sts get-caller-identity --query Arn --output text
+              aws ecr describe-repositories --region ap-southeast-2 \
+                --repository-names visign-web visign-model \
+                --query 'repositories[].repositoryName' --output text
