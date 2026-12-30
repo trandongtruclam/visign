@@ -4,7 +4,7 @@
     alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/target-type: ip
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}]'
-    alb.ingress.kubernetes.io/wafv2-acl-arn: arn:aws:wafv2:ap-southeast-2:121728644258:regional/webacl/visign-staging-web/97f66964-b237-416c-87b8-e699eec4bade
+    alb.ingress.kubernetes.io/wafv2-acl-arn: WAF_ACL_ARN
     alb.ingress.kubernetes.io/healthcheck-path: /healthz
     alb.ingress.kubernetes.io/success-codes: "200"
 - op: replace

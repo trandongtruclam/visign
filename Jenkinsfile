@@ -1,6 +1,6 @@
 // Web image: lint, immutable ECR tag, scan findings, then point the staging Deployment at the digest.
 // Do not run until this commit is on the remote. The agent builds whatever Git checks out.
-// SageMaker is not called here. Argo CD is not the applier yet; the pin stage patches Deployment/web.
+// Training pipeline is not called here. Argo CD is not the applier yet; the pin stage patches Deployment/web.
 pipeline {
   agent {
     kubernetes {
@@ -35,7 +35,7 @@ spec:
         requests: {cpu: "50m", memory: "128Mi"}
         limits: {cpu: "500m", memory: "256Mi"}
     - name: kubectl
-      image: bitnamilegacy/kubectl:1.33.4
+      image: alpine/k8s:1.35.0
       command: ["sleep", "infinity"]
       volumeMounts: [{name: shared, mountPath: /shared}]
       resources:
@@ -45,9 +45,10 @@ spec:
     }
   }
 
+  // Values set globally in Jenkins win, see deploy/local/jenkins-values.yaml in the visign repo.
   environment {
-    AWS_REGION = "ap-southeast-2"
-    REGISTRY   = "121728644258.dkr.ecr.ap-southeast-2.amazonaws.com"
+    AWS_REGION = "us-east-2"
+    REGISTRY   = "${env.REGISTRY ?: '569486437992.dkr.ecr.us-east-2.amazonaws.com'}"
     IMAGE      = "visign-web"
   }
 
@@ -67,10 +68,21 @@ spec:
     }
     stage("build and push") {
       steps {
+        container("kubectl") {
+          sh '''
+            set -eu
+            if [ -n "${APP_URL:-}" ]; then echo "$APP_URL" > /shared/app-url; exit 0; fi
+            HOST="$(kubectl get ingress visign -n visign -o jsonpath='{.status.loadBalancer.ingress[0].hostname}')"
+            test -n "$HOST"
+            echo "http://$HOST" > /shared/app-url
+          '''
+        }
         container("aws") {
           sh '''
             set -eu
             umask 077
+            set +x
+            if [ -n "${CLERK_PUBLISHABLE_KEY:-}" ]; then printf %s "$CLERK_PUBLISHABLE_KEY" > /shared/clerk-pk; exit 0; fi
             aws ssm get-parameter \
               --region "${AWS_REGION}" \
               --name /visign-staging/clerk-publishable-key \
@@ -86,12 +98,12 @@ spec:
             set +x
             export NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY="$(tr -d "\r\n" < /shared/clerk-pk)"
             set -x
-            /kaniko/executor \
+            /kaniko/executor ${KANIKO_FLAGS:-} \
               --context="${WORKSPACE}" \
               --dockerfile="${WORKSPACE}/Dockerfile" \
               --destination="${REGISTRY}/${IMAGE}:${TAG}" \
               --build-arg NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY \
-              --build-arg NEXT_PUBLIC_APP_URL=http://k8s-visign-visign-ec0ed3a796-1597395273.ap-southeast-2.elb.amazonaws.com \
+              --build-arg NEXT_PUBLIC_APP_URL="$(cat /shared/app-url)" \
               --digest-file=/shared/digest
             echo "${TAG}" > /shared/tag
             rm -f /shared/clerk-pk
@@ -104,6 +116,7 @@ spec:
         container("aws") {
           sh '''
             set -eu
+            case "$REGISTRY" in *.amazonaws.com) ;; *) echo "image scan needs ECR, skipped"; exit 0;; esac
             TAG="$(cat /shared/tag)"
             aws ecr wait image-scan-complete \
               --region "${AWS_REGION}" \

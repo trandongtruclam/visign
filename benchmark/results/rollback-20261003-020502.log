@@ -1,0 +1,5 @@
+1790967902.889 current revision: 1         <none>
+1790967903.071 deploying BAD release (MODEL_DIR points to nothing)
+1790967964.225 bad release detected as not-ready after 60s; ready pods still serving: 1
+1790967967.067 rollback completed in 4s (detect->stable); total incident 64s
+1790967968.925 served model: {"status":"ready","model_version":"m-20261003014236-da03cce3"}

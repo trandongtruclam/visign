@@ -1,0 +1,1444 @@
+request_id=a2c0a248-b890-4f02-81e1-3438b0fe6f2a method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36152 - "GET /readyz HTTP/1.1" 200 OK
+request_id=9dbd8867-6a86-4b15-97a9-2268b17a5eff method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:60916 - "GET /healthz HTTP/1.1" 200 OK
+request_id=29d90779-a538-4d5d-903c-b924a24b214c method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:60932 - "GET /readyz HTTP/1.1" 200 OK
+request_id=87185728-c85c-478d-bcf0-c00141957b97 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:60938 - "GET /readyz HTTP/1.1" 200 OK
+request_id=f1c6f6c9-3e7b-445b-97a4-ef2e08d84745 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:44280 - "GET /healthz HTTP/1.1" 200 OK
+request_id=58bda7c0-4967-4080-be0b-7301c55db6ac method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:44292 - "GET /readyz HTTP/1.1" 200 OK
+request_id=a61c0567-0684-450d-a37d-3ca60cc2f94a method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:44294 - "GET /readyz HTTP/1.1" 200 OK
+request_id=1277ec06-c2f7-4f8d-bedc-2916fd8c5339 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46344 - "GET /healthz HTTP/1.1" 200 OK
+request_id=9b2e1c68-8be1-4110-b578-303488c754b2 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46346 - "GET /readyz HTTP/1.1" 200 OK
+request_id=32b2800b-6cb4-40a9-8cbe-d6832d41efc9 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46362 - "GET /readyz HTTP/1.1" 200 OK
+request_id=870906c9-ba44-4a27-8f6d-9211be0c5391 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53046 - "GET /healthz HTTP/1.1" 200 OK
+request_id=7ac276af-d88c-4d7f-9946-74225469cae7 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53056 - "GET /readyz HTTP/1.1" 200 OK
+request_id=c0ee84a7-ae96-42e0-97ba-4ff593d90ed2 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53062 - "GET /readyz HTTP/1.1" 200 OK
+request_id=c8a80edc-8801-4038-8c49-1441a87bf36c method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53210 - "GET /healthz HTTP/1.1" 200 OK
+request_id=af99dcc7-9494-4f4b-bf9d-d536a14ce837 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53226 - "GET /readyz HTTP/1.1" 200 OK
+request_id=c41607bb-fcc6-404b-abe9-74aa33d4ab02 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53230 - "GET /readyz HTTP/1.1" 200 OK
+request_id=2c62955b-cee3-4514-8011-3540068e8138 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45058 - "GET /healthz HTTP/1.1" 200 OK
+request_id=e2351630-77cf-4707-8c54-736b15e86f5e method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45074 - "GET /readyz HTTP/1.1" 200 OK
+request_id=3389154d-3bc6-4574-a19e-d6daeb832d8f method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45078 - "GET /readyz HTTP/1.1" 200 OK
+request_id=4f67265e-2c22-4bae-8797-69d5bc562471 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:47860 - "GET /healthz HTTP/1.1" 200 OK
+request_id=d05893ea-1445-4230-b249-5be793e87777 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:47864 - "GET /readyz HTTP/1.1" 200 OK
+request_id=2c24bf26-cb9e-4d9c-acbb-67e5bf644d11 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:47876 - "GET /readyz HTTP/1.1" 200 OK
+request_id=614c863f-ea57-4726-9240-b678e007b78c method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46094 - "GET /healthz HTTP/1.1" 200 OK
+request_id=67fc7e0a-232d-49b3-829f-8f4b1a087f82 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46096 - "GET /readyz HTTP/1.1" 200 OK
+request_id=14172f52-5937-4eb9-ab0e-6acda022d3c8 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46102 - "GET /readyz HTTP/1.1" 200 OK
+request_id=8155c7bf-ff05-4e00-a9c5-175cd34cf663 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:40990 - "GET /healthz HTTP/1.1" 200 OK
+request_id=a97034d8-244b-486f-b894-f467c56ea51a method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:41004 - "GET /readyz HTTP/1.1" 200 OK
+request_id=b863f254-9e88-4a92-bbd3-99c8784edcd5 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:41020 - "GET /readyz HTTP/1.1" 200 OK
+request_id=dcd72d2d-bef3-4b8c-bfca-8f285ec3a929 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:54096 - "GET /healthz HTTP/1.1" 200 OK
+request_id=a10636f1-9c81-41ee-9f29-ff0971fa99b0 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:54110 - "GET /readyz HTTP/1.1" 200 OK
+request_id=cd96a1ca-34eb-47a9-adc1-dd3067272174 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:54126 - "GET /readyz HTTP/1.1" 200 OK
+request_id=c26d7f5f-d01f-4529-981c-a4c5f686f3f8 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:37606 - "GET /healthz HTTP/1.1" 200 OK
+request_id=80f0101d-6bf9-414c-8018-8de38d6b958c method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:37608 - "GET /readyz HTTP/1.1" 200 OK
+request_id=646dc477-51ae-4b35-900c-80bbd4bc3b3e method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:37612 - "GET /readyz HTTP/1.1" 200 OK
+request_id=54d1a93d-c639-46e3-af60-39f7ac6738ff method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:49128 - "GET /healthz HTTP/1.1" 200 OK
+request_id=31fa83f3-8133-4a56-86f7-32d11c611ab5 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:49134 - "GET /readyz HTTP/1.1" 200 OK
+request_id=5c5297e0-d5bc-4845-a7be-02926ae42313 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:49148 - "GET /readyz HTTP/1.1" 200 OK
+request_id=b9473b68-9b48-43ed-90aa-31a9ff0497b4 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36396 - "GET /healthz HTTP/1.1" 200 OK
+request_id=26e8dee2-a54c-4d08-921f-509f03d56ce3 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36400 - "GET /readyz HTTP/1.1" 200 OK
+request_id=3ec2b979-6693-4b26-a722-261d1c6a32d0 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36410 - "GET /readyz HTTP/1.1" 200 OK
+request_id=a8e32dcb-6619-4163-bad4-c4856c97ccb4 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:48692 - "GET /healthz HTTP/1.1" 200 OK
+request_id=ec4160f0-683b-463e-802d-5d6d7293637c method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:48706 - "GET /readyz HTTP/1.1" 200 OK
+request_id=a65fbc65-f6a9-4670-a0da-235810cd42e7 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:48714 - "GET /readyz HTTP/1.1" 200 OK
+request_id=010ce7c6-61eb-4eb0-a354-8c66fda35341 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38646 - "GET /healthz HTTP/1.1" 200 OK
+request_id=cf6605e5-7093-4d4b-bca9-37bf9303020a method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38656 - "GET /readyz HTTP/1.1" 200 OK
+request_id=e8b4fe00-9c9f-4759-b7ed-677fbf40744c method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38670 - "GET /readyz HTTP/1.1" 200 OK
+request_id=30db6f8d-c5e1-45e0-ac97-ecaf6b688d39 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:44386 - "GET /healthz HTTP/1.1" 200 OK
+request_id=3b44a13c-853c-4a51-ad2f-5bdad55d7d65 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:44398 - "GET /readyz HTTP/1.1" 200 OK
+request_id=897cda12-637a-44f3-b08a-6f767f885461 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:44400 - "GET /readyz HTTP/1.1" 200 OK
+request_id=f7efe628-2616-41b8-bd59-a07721adb6a8 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46310 - "GET /healthz HTTP/1.1" 200 OK
+request_id=7ecbd1f8-af9c-4ac6-a70f-5d02249aa420 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46320 - "GET /readyz HTTP/1.1" 200 OK
+request_id=a8662a85-a696-482e-90ac-c15c131ddbff method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46336 - "GET /readyz HTTP/1.1" 200 OK
+request_id=7f8e7cd6-c53a-4a5e-98a1-a5ec25342a2b method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:34388 - "GET /healthz HTTP/1.1" 200 OK
+request_id=10613cdd-c95c-4b4b-8826-2b19f47a49b6 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:34400 - "GET /readyz HTTP/1.1" 200 OK
+request_id=d58957f1-aad3-4e3a-924f-f3859367491e method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:34408 - "GET /readyz HTTP/1.1" 200 OK
+request_id=b92dd23b-de7c-41b4-a8d9-5489a58bcf83 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57166 - "GET /healthz HTTP/1.1" 200 OK
+request_id=011c1916-9767-4beb-bfc3-f723c02d4766 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57172 - "GET /readyz HTTP/1.1" 200 OK
+request_id=d7d5de2d-da60-4a9f-b326-6f987deb7520 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57186 - "GET /readyz HTTP/1.1" 200 OK
+request_id=0d5232ce-9c42-4930-8068-709b65db1693 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:52412 - "GET /healthz HTTP/1.1" 200 OK
+request_id=bef25fc7-a2b6-4497-bce1-092e579a42c3 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:52418 - "GET /readyz HTTP/1.1" 200 OK
+request_id=be121dfc-bfea-461a-a7e5-ec03dac8f05c method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:52430 - "GET /readyz HTTP/1.1" 200 OK
+request_id=bb7531ef-085b-4bc7-aa0b-695a149b3495 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:37164 - "GET /healthz HTTP/1.1" 200 OK
+request_id=9f93edc2-ed0c-441c-834d-41a4e1f8a6df method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:37170 - "GET /readyz HTTP/1.1" 200 OK
+request_id=b03b569e-f19d-4312-89fb-0c96e0e5931f method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:37172 - "GET /readyz HTTP/1.1" 200 OK
+request_id=365c3239-ba76-42c4-9c02-1163f93e595e method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:59180 - "GET /healthz HTTP/1.1" 200 OK
+request_id=d05177b3-b3b4-44e6-b028-55cef2138f98 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:59196 - "GET /readyz HTTP/1.1" 200 OK
+request_id=7dd5ade6-3870-4704-9722-952d46fea50f method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:59198 - "GET /readyz HTTP/1.1" 200 OK
+request_id=e740f288-49ef-4a33-915e-9e4047559800 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51668 - "GET /healthz HTTP/1.1" 200 OK
+request_id=2f730acf-db8c-489e-8037-42748f5a5731 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51672 - "GET /readyz HTTP/1.1" 200 OK
+request_id=183287f5-34d7-4dd4-9b6b-c63e16c05820 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51686 - "GET /readyz HTTP/1.1" 200 OK
+request_id=14f09b09-f075-4569-9a19-b93bfc254d67 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51432 - "GET /healthz HTTP/1.1" 200 OK
+request_id=6b55cad2-0c6c-4a40-9a24-81ccc3e7173e method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51438 - "GET /readyz HTTP/1.1" 200 OK
+request_id=22ab9c9b-168c-4ea4-80c4-2c4f01ae3ec1 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51450 - "GET /readyz HTTP/1.1" 200 OK
+request_id=fad71155-fcbf-4563-b871-3fd12d057035 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38394 - "GET /healthz HTTP/1.1" 200 OK
+request_id=38f4db8e-a546-4b7c-97e5-52f998c500d4 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38404 - "GET /readyz HTTP/1.1" 200 OK
+request_id=f7358566-8f80-43b9-98f1-7f502a77bead method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38420 - "GET /readyz HTTP/1.1" 200 OK
+request_id=c38f1bd4-5513-41e1-8fdf-688b360a1795 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45314 - "GET /healthz HTTP/1.1" 200 OK
+request_id=88cb2298-32bd-461c-ac9e-a801e94345f8 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45318 - "GET /readyz HTTP/1.1" 200 OK
+request_id=0acc0f58-96c8-4bd3-9477-adf9ea10fbb6 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45320 - "GET /readyz HTTP/1.1" 200 OK
+request_id=522ac1c7-4314-4136-9d09-458278e1c72d method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:33602 - "GET /healthz HTTP/1.1" 200 OK
+request_id=841cecf3-e59c-406f-ae8f-79496947a55c method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:33610 - "GET /readyz HTTP/1.1" 200 OK
+request_id=bf89aed5-d012-4a52-8d12-9cb93c251510 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:33622 - "GET /readyz HTTP/1.1" 200 OK
+request_id=c4f4664d-b7c1-41b0-afb0-9a7180e943b1 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:54986 - "GET /healthz HTTP/1.1" 200 OK
+request_id=b4f39ca8-fded-4ab7-b39e-906040916dba method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:54992 - "GET /readyz HTTP/1.1" 200 OK
+request_id=25a60404-ce6e-443b-a83d-ca8409f07dcd method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:55002 - "GET /readyz HTTP/1.1" 200 OK
+request_id=67ec39a5-7b48-483c-b6a5-6ce2085454f0 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45066 - "GET /healthz HTTP/1.1" 200 OK
+request_id=312dbd17-3896-4283-9a16-b6e76b7905fd method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45080 - "GET /readyz HTTP/1.1" 200 OK
+request_id=74eea033-58bf-4903-9f55-ccb1ad1e5fb2 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     127.0.0.1:60642 - "GET /readyz HTTP/1.1" 200 OK
+request_id=97a469c3-ddeb-4b6e-b4a6-d2e11e2b17fa method=POST path=/api/predict-keypoints status=422 duration_ms=11.9 model_version=lstm_150.pt error_type=-
+INFO:     127.0.0.1:60642 - "POST /api/predict-keypoints HTTP/1.1" 422 Unprocessable Entity
+request_id=8b7f325d-fdc8-4f5a-a1b7-03cc36cbed8c method=POST path=/api/predict-keypoints status=422 duration_ms=4.4 model_version=lstm_150.pt error_type=-
+INFO:     127.0.0.1:60642 - "POST /api/predict-keypoints HTTP/1.1" 422 Unprocessable Entity
+request_id=3f45df97-991e-4b31-9126-f1dd86c3632c method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:45096 - "GET /readyz HTTP/1.1" 200 OK
+request_id=1704049c-263d-4f8e-ad06-bbb8ed76f977 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:54456 - "GET /healthz HTTP/1.1" 200 OK
+request_id=add76471-6171-4a14-9f0d-6d8948c2e7dc method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:54466 - "GET /readyz HTTP/1.1" 200 OK
+request_id=a0bdb932-53a0-4aec-92f3-7661438fff94 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     127.0.0.1:39496 - "GET /readyz HTTP/1.1" 200 OK
+request_id=41413478-7d31-442c-9b0c-423a0f747d70 method=POST path=/api/predict-keypoints status=200 duration_ms=1018.3 model_version=lstm_150.pt error_type=- preprocess_ms=21.6 infer_ms=326.6 serialize_ms=3.0
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1beffb5c-a4ae-42ea-89f7-4bda10075901 method=POST path=/api/predict-keypoints status=200 duration_ms=170.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=99d34eba-01de-44e2-82c1-b996c70d5f0a method=POST path=/api/predict-keypoints status=200 duration_ms=309.5 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fc9f6802-2118-4c36-a3e5-0d2e01bde3e9 method=POST path=/api/predict-keypoints status=200 duration_ms=98.1 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9dcbc94b-fe17-4b3a-8f73-ea2b0d2754ca method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:54474 - "GET /readyz HTTP/1.1" 200 OK
+request_id=5b2ce4aa-daf6-4ffb-a1da-204d4d305368 method=POST path=/api/predict-keypoints status=200 duration_ms=100.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d9bb68a8-3e15-4f60-a5cf-571addd50464 method=POST path=/api/predict-keypoints status=200 duration_ms=86.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.7 infer_ms=15.9 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c9fb6132-92f9-4863-83b3-8a94f33e4496 method=POST path=/api/predict-keypoints status=200 duration_ms=1041.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.2 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2e25785c-bedd-4686-8562-e046fa2dc52a method=POST path=/api/predict-keypoints status=200 duration_ms=70.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.8 serialize_ms=0.2
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=28eaa6c7-2afb-4434-a4cb-9b9772922479 method=POST path=/api/predict-keypoints status=200 duration_ms=147.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d62312f3-8588-44ca-9357-cdaf59fb1747 method=POST path=/api/predict-keypoints status=200 duration_ms=227.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b03d4ace-f506-4990-b857-0a740e90162b method=POST path=/api/predict-keypoints status=200 duration_ms=79.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0c47f7cf-5896-47cf-aec7-a65d7d15ce06 method=POST path=/api/predict-keypoints status=200 duration_ms=84.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=18.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=872508e6-4edc-4ed1-aafa-0b67669635ca method=POST path=/api/predict-keypoints status=200 duration_ms=214.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d6edb488-e894-44cf-bc99-bcd974c6eeba method=POST path=/api/predict-keypoints status=200 duration_ms=79.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9969d4db-73b0-46c7-acc6-0b7c48def4d8 method=POST path=/api/predict-keypoints status=200 duration_ms=108.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6c6f6cd0-f914-44b3-889d-2d32b59a606c method=POST path=/api/predict-keypoints status=200 duration_ms=97.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=70ccb1ea-6930-4966-8c49-e71f145cf3a9 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36874 - "GET /healthz HTTP/1.1" 200 OK
+request_id=fd09112c-b642-4fda-b900-588bd8ef7949 method=POST path=/api/predict-keypoints status=200 duration_ms=300.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=53e7a3bb-785d-49f4-b3be-e7e7b1f7ed6f method=POST path=/api/predict-keypoints status=200 duration_ms=92.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=afbd47e3-866c-4486-8536-27fa50ccb97c method=POST path=/api/predict-keypoints status=200 duration_ms=89.4 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9af3a75a-783b-4122-ad66-204d5a5f2c98 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36880 - "GET /readyz HTTP/1.1" 200 OK
+request_id=2fceee56-d8ca-4684-b740-085ed6b439ee method=POST path=/api/predict-keypoints status=200 duration_ms=222.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=19576255-e61f-4fd4-a3a3-26ac886573d0 method=POST path=/api/predict-keypoints status=200 duration_ms=89.4 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=409a3dec-a708-43ad-baac-440756c049c0 method=POST path=/api/predict-keypoints status=200 duration_ms=91.5 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c754dd2b-7c23-463f-9b1b-2b5057548eea method=POST path=/api/predict-keypoints status=200 duration_ms=246.6 model_version=lstm_150.pt error_type=- preprocess_ms=16.8 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6d57ae4d-14fd-41f7-b20c-2d94d12f01a0 method=POST path=/api/predict-keypoints status=200 duration_ms=84.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.2 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=44b67fb0-fe33-4675-91ac-489c8d314415 method=POST path=/api/predict-keypoints status=200 duration_ms=101.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4689828e-bdd3-46aa-b76c-d1de081cb1e4 method=POST path=/api/predict-keypoints status=200 duration_ms=127.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d7b2a328-b39a-426b-85a7-7ca453481917 method=POST path=/api/predict-keypoints status=200 duration_ms=220.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2d5fdfe9-52a0-4f0b-be41-b82756208079 method=POST path=/api/predict-keypoints status=200 duration_ms=103.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f2affd78-e817-4681-b4ab-b545d47a34e2 method=POST path=/api/predict-keypoints status=200 duration_ms=88.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=438a35c6-cfec-4259-bb2b-c238abc6367d method=POST path=/api/predict-keypoints status=200 duration_ms=211.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=15.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=959805fc-0ae1-49d6-850e-b26711ee1d61 method=POST path=/api/predict-keypoints status=200 duration_ms=104.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9ec8a150-d330-4815-b2f2-65ac147dbaa1 method=POST path=/api/predict-keypoints status=200 duration_ms=77.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8bf34504-e0ab-4319-98df-46ae703843c8 method=POST path=/api/predict-keypoints status=200 duration_ms=219.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=54e39722-f5f0-48a5-a951-e554a7a188b2 method=POST path=/api/predict-keypoints status=200 duration_ms=95.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0998f77f-3f4c-4428-aeef-aafa3e86a6b6 method=POST path=/api/predict-keypoints status=200 duration_ms=100.3 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9a080b1d-da1d-466d-900a-203682b4f27c method=POST path=/api/predict-keypoints status=200 duration_ms=83.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f3575dba-8fec-4c62-97ae-29b5a81ea9f8 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36888 - "GET /readyz HTTP/1.1" 200 OK
+request_id=168fbe79-5386-408f-bb70-332dd03388d4 method=POST path=/api/predict-keypoints status=200 duration_ms=270.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=18.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=475997e5-5996-43de-aa72-b0c91c22d32f method=POST path=/api/predict-keypoints status=200 duration_ms=69.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d41a5c6a-a6de-4dc8-99dc-6c6d014a88c4 method=POST path=/api/predict-keypoints status=200 duration_ms=72.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6a4afdca-1260-44c5-8b17-00b53b1e184b method=POST path=/api/predict-keypoints status=200 duration_ms=204.0 model_version=lstm_150.pt error_type=- preprocess_ms=10.3 infer_ms=20.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7a3a6501-a1c1-4d27-8128-c649bcaccc17 method=POST path=/api/predict-keypoints status=200 duration_ms=65.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5006328b-932e-4005-9030-939f582c14fc method=POST path=/api/predict-keypoints status=200 duration_ms=68.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5aef3530-60fd-4ecf-93d8-f0e47299b9ca method=POST path=/api/predict-keypoints status=200 duration_ms=233.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=20.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d9d1afc6-4933-4031-af8f-6b5a5400d43a method=POST path=/api/predict-keypoints status=200 duration_ms=85.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f3f99b08-3f7a-4bbd-8d13-8915e00e3dce method=POST path=/api/predict-keypoints status=200 duration_ms=80.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6c2c3cbe-7216-4acb-99bd-73f68b030f3b method=POST path=/api/predict-keypoints status=200 duration_ms=65.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dfe8db03-e3e8-4d92-b976-e56cd201cd4c method=POST path=/api/predict-keypoints status=200 duration_ms=210.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1ebf8235-8e5c-4d00-a14e-4816751d2d2a method=POST path=/api/predict-keypoints status=200 duration_ms=87.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c1892af4-a923-4e0d-9929-47aab0521cd1 method=POST path=/api/predict-keypoints status=200 duration_ms=62.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9e64437e-e69d-43bf-95b7-33b8b46aecb7 method=POST path=/api/predict-keypoints status=200 duration_ms=211.1 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=aafb7eeb-9de5-41bd-b19e-21b882f0f7fb method=POST path=/api/predict-keypoints status=200 duration_ms=93.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7c5b58b8-b2ce-4515-a5ea-52961c8c10d6 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:43134 - "GET /healthz HTTP/1.1" 200 OK
+request_id=d86114e1-077e-4570-9dcb-4fe83781852c method=POST path=/api/predict-keypoints status=200 duration_ms=80.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=17ae4b89-5680-4bd7-bcab-bc6f37b37804 method=POST path=/api/predict-keypoints status=200 duration_ms=223.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b471a5de-9862-490b-9e8b-4ad511efa0d3 method=POST path=/api/predict-keypoints status=200 duration_ms=109.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8f6f1fb1-0767-48ce-af0e-b392b0a3b38c method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:43140 - "GET /readyz HTTP/1.1" 200 OK
+request_id=f2ce1d76-39c9-414e-833a-6ee7a1f763fe method=POST path=/api/predict-keypoints status=200 duration_ms=75.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2df3c7ae-6daf-444c-9d03-d14bf13090c8 method=POST path=/api/predict-keypoints status=200 duration_ms=76.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ae66a2e6-49a5-481d-b4f1-f7dee5ef5654 method=POST path=/api/predict-keypoints status=200 duration_ms=221.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b1f6fee0-f268-4fdd-96d1-ca890cbf849e method=POST path=/api/predict-keypoints status=200 duration_ms=75.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=18.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b3867dcc-2c61-4fdf-94ac-cbaf6d79d292 method=POST path=/api/predict-keypoints status=200 duration_ms=78.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=22.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=28d67d20-b68d-48e7-bb80-f84bd5227279 method=POST path=/api/predict-keypoints status=200 duration_ms=216.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=18.5 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fc05d449-e7de-449e-86f7-f75a0c944ee4 method=POST path=/api/predict-keypoints status=200 duration_ms=72.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cc55d872-83c3-4b1e-a58c-d043e5f2ec77 method=POST path=/api/predict-keypoints status=200 duration_ms=80.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7b7d8d3b-6a75-4544-93b9-0cd7b8eecbcf method=POST path=/api/predict-keypoints status=200 duration_ms=228.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e7069d8c-cb9b-4588-90b8-ea6e9321647c method=POST path=/api/predict-keypoints status=200 duration_ms=81.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=18de4737-2433-44e6-a338-745bab49891b method=POST path=/api/predict-keypoints status=200 duration_ms=74.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1ba5d692-58e5-415b-8be6-2f07551f087e method=POST path=/api/predict-keypoints status=200 duration_ms=82.7 model_version=lstm_150.pt error_type=- preprocess_ms=10.4 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5bff9b7b-e561-46cf-98d5-6a1dda258524 method=POST path=/api/predict-keypoints status=200 duration_ms=214.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b274b016-6f52-4a1b-9d90-00f77cac8970 method=POST path=/api/predict-keypoints status=200 duration_ms=107.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=00fba38b-e6fa-40bc-b28a-064dfa3aeb22 method=POST path=/api/predict-keypoints status=200 duration_ms=84.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1fc0711f-345b-4b12-b5b2-55ace87d23c8 method=POST path=/api/predict-keypoints status=200 duration_ms=209.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4608b1a4-ed1a-46e8-8bcc-1925da70f336 method=POST path=/api/predict-keypoints status=200 duration_ms=72.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=adb51467-64f7-4c89-8768-32b10831b909 method=POST path=/api/predict-keypoints status=200 duration_ms=88.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=daffc7f0-77e3-4250-9471-aa39889a6805 method=POST path=/api/predict-keypoints status=200 duration_ms=69.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2b73e9bc-74d6-4987-9397-e4abfd05840f method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:43150 - "GET /readyz HTTP/1.1" 200 OK
+request_id=3a8dffc8-96ee-4b49-81ee-f34f8f9af349 method=POST path=/api/predict-keypoints status=200 duration_ms=207.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=15.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e164b4a8-a8ab-4ac0-8abf-f54ed349d4ab method=POST path=/api/predict-keypoints status=200 duration_ms=88.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6640f08d-d21f-44ea-8516-ba4ad7756c8f method=POST path=/api/predict-keypoints status=200 duration_ms=77.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d6679f42-ad7b-4dde-8ddb-aa0cfd093309 method=POST path=/api/predict-keypoints status=200 duration_ms=215.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=041dac37-1da2-490d-a0b5-337d14590a0d method=POST path=/api/predict-keypoints status=200 duration_ms=78.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5bee25f8-ea0d-4e67-bcd9-240c4b5c1248 method=POST path=/api/predict-keypoints status=200 duration_ms=79.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1898eea1-81bd-46be-bbfa-5f9596108dc8 method=POST path=/api/predict-keypoints status=200 duration_ms=211.1 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1033ef99-7cc9-4f7c-9206-26d69dc6308a method=POST path=/api/predict-keypoints status=200 duration_ms=74.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b733c9bb-3688-4153-8873-ff8ec3553d0e method=POST path=/api/predict-keypoints status=200 duration_ms=70.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=02619dab-f20b-49ea-82e7-c56aff5fe39a method=POST path=/api/predict-keypoints status=200 duration_ms=83.7 model_version=lstm_150.pt error_type=- preprocess_ms=7.6 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a48b46ad-73a5-49fb-a68a-51649b2ab731 method=POST path=/api/predict-keypoints status=200 duration_ms=220.4 model_version=lstm_150.pt error_type=- preprocess_ms=7.7 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=23e45134-6de9-4da4-8cc3-82f4b524a3a5 method=POST path=/api/predict-keypoints status=200 duration_ms=77.1 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=279b8ce0-55f9-427c-a54e-fe3a33807f08 method=POST path=/api/predict-keypoints status=200 duration_ms=72.6 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.2 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bbf292c0-8641-4e0d-b684-88a9f3a389bf method=POST path=/api/predict-keypoints status=200 duration_ms=222.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6764d363-6507-4f57-ac2c-85a7f382e2d8 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53408 - "GET /healthz HTTP/1.1" 200 OK
+request_id=cea2be52-cdc5-4be4-b519-88ef97d67081 method=POST path=/api/predict-keypoints status=200 duration_ms=76.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4d71616b-a2b8-4866-bead-d7e4a6c46e89 method=POST path=/api/predict-keypoints status=200 duration_ms=97.5 model_version=lstm_150.pt error_type=- preprocess_ms=12.1 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=14731e3a-5912-4676-bde8-330ff540cf6f method=POST path=/api/predict-keypoints status=200 duration_ms=82.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=caafe7c8-5dc9-41ad-87a4-5107153a0b43 method=POST path=/api/predict-keypoints status=200 duration_ms=222.8 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=23b76957-5e20-420d-8839-e371c9ef7943 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53424 - "GET /readyz HTTP/1.1" 200 OK
+request_id=87295a05-77de-42c5-8bc8-dcf4e1484a80 method=POST path=/api/predict-keypoints status=200 duration_ms=82.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=832c874d-43c5-47cb-8212-485ae2f20237 method=POST path=/api/predict-keypoints status=200 duration_ms=130.0 model_version=lstm_150.pt error_type=- preprocess_ms=7.7 infer_ms=15.9 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=022c76b8-99af-43bd-8670-2a6065213a5d method=POST path=/api/predict-keypoints status=200 duration_ms=214.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4e5ae871-1eb1-4266-9f6d-6cd11c71e2ba method=POST path=/api/predict-keypoints status=200 duration_ms=77.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1bc8f287-1aa5-4e5c-81b3-93b6c62efad0 method=POST path=/api/predict-keypoints status=200 duration_ms=75.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f761b802-5401-42bf-8068-afc480816ca4 method=POST path=/api/predict-keypoints status=200 duration_ms=72.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1a068868-460f-45e8-8839-5f739127dc00 method=POST path=/api/predict-keypoints status=200 duration_ms=209.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dcc3ad23-85be-4964-ae2c-d91008681dc3 method=POST path=/api/predict-keypoints status=200 duration_ms=74.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b8b9fe3f-727f-4cd4-948e-ce38c404f658 method=POST path=/api/predict-keypoints status=200 duration_ms=69.3 model_version=lstm_150.pt error_type=- preprocess_ms=7.6 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dbd8bc3e-d554-49eb-aca7-f82932b1fb6d method=POST path=/api/predict-keypoints status=200 duration_ms=214.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:39496 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=42c8a3f3-ca0d-490c-826e-d9d248f9ca6a method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53428 - "GET /readyz HTTP/1.1" 200 OK
+request_id=88043b3d-a4bb-4511-8cde-58bf8afbcd7d method=POST path=/api/predict-keypoints status=200 duration_ms=181.8 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=18.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=56b1cff2-70a0-4b3e-b16f-7a04ecae074e method=POST path=/api/predict-keypoints status=200 duration_ms=464.5 model_version=lstm_150.pt error_type=- preprocess_ms=153.1 infer_ms=18.7 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=67533190-0038-40d6-803e-8642f9d105da method=POST path=/api/predict-keypoints status=200 duration_ms=465.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5afad813-c987-4ca1-ba9b-7c6eb1e926b5 method=POST path=/api/predict-keypoints status=200 duration_ms=459.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9794edad-96d7-45e9-8017-c96f0c4d27ec method=POST path=/api/predict-keypoints status=200 duration_ms=56.6 model_version=lstm_150.pt error_type=- preprocess_ms=12.2 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=69718002-c67e-48a4-8836-94369300200e method=POST path=/api/predict-keypoints status=200 duration_ms=538.9 model_version=lstm_150.pt error_type=- preprocess_ms=10.5 infer_ms=18.5 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=eb81d6c7-f04a-4cf6-9820-0ec76d87a343 method=POST path=/api/predict-keypoints status=200 duration_ms=55.4 model_version=lstm_150.pt error_type=- preprocess_ms=10.2 infer_ms=20.6 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=49dbe8bf-886f-4cf9-bae7-ffa23300e514 method=POST path=/api/predict-keypoints status=200 duration_ms=104.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f961c501-e63a-46b2-9c1d-d2684270fe3d method=GET path=/healthz status=200 duration_ms=2.2 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36220 - "GET /healthz HTTP/1.1" 200 OK
+request_id=5f876a77-2c38-472a-87e8-78c121481294 method=POST path=/api/predict-keypoints status=200 duration_ms=286.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7e432d4e-eee5-4689-8f1b-5c7e1a5a87d8 method=POST path=/api/predict-keypoints status=200 duration_ms=286.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.2 infer_ms=18.1 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b7c004e3-1d47-4a62-8b0d-8ba962dd6537 method=POST path=/api/predict-keypoints status=200 duration_ms=284.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5de24176-6674-4607-b9fb-d78a8bb50cd7 method=POST path=/api/predict-keypoints status=200 duration_ms=284.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=571244a0-d6d2-44c1-9be1-4ccd7f9ce753 method=POST path=/api/predict-keypoints status=200 duration_ms=284.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.2 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cd721204-c5b1-4f74-a004-7e9f2bc5c6f0 method=POST path=/api/predict-keypoints status=200 duration_ms=92.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=43b2e661-19a4-4ca4-9098-a6699545dbd3 method=POST path=/api/predict-keypoints status=200 duration_ms=93.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8c80350e-ee81-4516-9498-490c820b76cf method=POST path=/api/predict-keypoints status=200 duration_ms=331.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ca90e67e-15f6-41fd-896a-8373bd7f6ced method=POST path=/api/predict-keypoints status=200 duration_ms=321.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8cae952c-7b42-458c-826e-1845c49a0116 method=POST path=/api/predict-keypoints status=200 duration_ms=355.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e88ffc39-e52f-4559-b631-c442082c27ac method=GET path=/readyz status=200 duration_ms=46.7 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36226 - "GET /readyz HTTP/1.1" 200 OK
+request_id=c8515683-d57a-42fb-8690-544a505859bf method=POST path=/api/predict-keypoints status=200 duration_ms=334.0 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b948e1d4-fcad-4332-bc5e-58c3b41cdcb1 method=POST path=/api/predict-keypoints status=200 duration_ms=334.4 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=17.4 serialize_ms=0.2
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=53cd3749-7602-424a-a3ae-9a98f54ba326 method=POST path=/api/predict-keypoints status=200 duration_ms=286.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=34c65f75-7d39-4df3-8928-dda490c225e7 method=POST path=/api/predict-keypoints status=200 duration_ms=286.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1adae42e-91de-4bde-99a8-ebe5b2eb77dd method=POST path=/api/predict-keypoints status=200 duration_ms=286.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=66c0bf69-08f2-4805-8dfc-f7347d69c33c method=POST path=/api/predict-keypoints status=200 duration_ms=88.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4aadc4ba-334d-4f0b-a477-d902fc5fbf87 method=POST path=/api/predict-keypoints status=200 duration_ms=133.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=afa4d9a6-98b5-48f5-8e30-24571483a2e8 method=POST path=/api/predict-keypoints status=200 duration_ms=107.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=18.1 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0e5940e4-619a-4e60-a8eb-294d6056b265 method=POST path=/api/predict-keypoints status=200 duration_ms=300.4 model_version=lstm_150.pt error_type=- preprocess_ms=9.9 infer_ms=23.7 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=07ee29f4-7b9b-489d-82c9-70436183c82f method=POST path=/api/predict-keypoints status=200 duration_ms=343.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fcfc2bd9-3607-43d9-80a1-125f8a133158 method=POST path=/api/predict-keypoints status=200 duration_ms=307.0 model_version=lstm_150.pt error_type=- preprocess_ms=9.7 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=12969140-5402-43e1-9772-7a4001243b64 method=POST path=/api/predict-keypoints status=200 duration_ms=307.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1a4a9eec-fa82-41a1-9f64-07c68d2f4183 method=POST path=/api/predict-keypoints status=200 duration_ms=355.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1f1699a2-9daa-424f-bbf6-7f6689c8fd3c method=POST path=/api/predict-keypoints status=200 duration_ms=141.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=18.1 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fb2c8871-44fe-4655-aa58-e8e4ed9ba3a8 method=POST path=/api/predict-keypoints status=200 duration_ms=142.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=18.2 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c7855f91-014a-4875-b163-92e848754139 method=POST path=/api/predict-keypoints status=200 duration_ms=237.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=19.2 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=45ff0c0f-627a-4e47-acb6-122886d59361 method=POST path=/api/predict-keypoints status=200 duration_ms=282.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fc529afa-15cb-4a0e-bfa4-57d75359484b method=POST path=/api/predict-keypoints status=200 duration_ms=289.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=35ed8f99-204b-42a0-a828-4beac8a022a3 method=POST path=/api/predict-keypoints status=200 duration_ms=289.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=32ce3ef8-f9f8-4125-849c-77163a4ae023 method=POST path=/api/predict-keypoints status=200 duration_ms=338.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7617e9ea-9918-447b-8697-7896982d2e48 method=POST path=/api/predict-keypoints status=200 duration_ms=136.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0c5dbde7-8b7c-443f-bfab-a6cab27c4e65 method=POST path=/api/predict-keypoints status=200 duration_ms=137.2 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f8790b4d-d1ca-4498-ae69-8a07e0b60db9 method=POST path=/api/predict-keypoints status=200 duration_ms=226.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3446d296-7647-47ed-ac83-0ff6be727c7b method=POST path=/api/predict-keypoints status=200 duration_ms=274.6 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6569eefd-7e4e-496f-8e38-6cadafa4d5db method=POST path=/api/predict-keypoints status=200 duration_ms=92.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3df1c79c-b54d-49d5-93fa-6b8d26add41f method=POST path=/api/predict-keypoints status=200 duration_ms=292.4 model_version=lstm_150.pt error_type=- preprocess_ms=16.0 infer_ms=17.9 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=923a0b40-93b2-4278-bc73-d577376e07eb method=POST path=/api/predict-keypoints status=200 duration_ms=341.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=876e057e-c179-4e97-9394-08677621f348 method=POST path=/api/predict-keypoints status=200 duration_ms=324.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bf9d134e-4863-456d-afc5-d5b3cd80441a method=POST path=/api/predict-keypoints status=200 duration_ms=325.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=16.2 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0c5551a6-b862-4d0a-bbdb-c4336248d55b method=POST path=/api/predict-keypoints status=200 duration_ms=325.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.7 infer_ms=15.9 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8e09bbac-f5ee-495d-8314-5890c1867da1 method=POST path=/api/predict-keypoints status=200 duration_ms=92.1 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bd637f0c-b394-4430-901a-d1dfde552a5f method=POST path=/api/predict-keypoints status=200 duration_ms=92.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=23a958ac-73ab-4144-b6b4-045791c6ec74 method=POST path=/api/predict-keypoints status=200 duration_ms=311.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a87c37d3-e3a1-4a53-8771-a7e3529b71b8 method=POST path=/api/predict-keypoints status=200 duration_ms=319.1 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=68185190-4b2b-441a-af59-0e03b40eb39f method=POST path=/api/predict-keypoints status=200 duration_ms=342.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=51d2bfeb-f50d-486d-aa03-60e5834b155a method=POST path=/api/predict-keypoints status=200 duration_ms=332.4 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d1dfd3bf-f3da-4351-8064-956a2ae75341 method=POST path=/api/predict-keypoints status=200 duration_ms=332.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=18.1 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d6ad35e0-fb62-41f4-b21b-b2b0598e5692 method=POST path=/api/predict-keypoints status=200 duration_ms=48.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a4549ec3-f864-4805-a098-b166dce7fbe4 method=POST path=/api/predict-keypoints status=200 duration_ms=126.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=157cc866-f488-4439-af98-f1779cee2d34 method=POST path=/api/predict-keypoints status=200 duration_ms=327.8 model_version=lstm_150.pt error_type=- preprocess_ms=12.9 infer_ms=18.8 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=70e76060-23e4-4303-a5bf-37b6d9f08d4f method=POST path=/api/predict-keypoints status=200 duration_ms=115.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=18.8 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=80be44bd-0c72-4e6a-9012-ec0e1c82db50 method=POST path=/api/predict-keypoints status=200 duration_ms=115.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d32fe8fb-99ad-4ffa-8ff0-b88984469289 method=POST path=/api/predict-keypoints status=200 duration_ms=312.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9c132840-e210-455f-93c0-9065ef28ee38 method=POST path=/api/predict-keypoints status=200 duration_ms=245.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=18.0 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9d7f1dfa-8945-4dd8-b706-7050fc1d18ec method=POST path=/api/predict-keypoints status=200 duration_ms=97.8 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=724998b3-1753-4acc-bc03-9b0b5ea3abd2 method=POST path=/api/predict-keypoints status=200 duration_ms=150.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=adde622e-1912-4398-9eac-65def36ed961 method=POST path=/api/predict-keypoints status=200 duration_ms=292.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4632efa1-14a3-4a4e-982c-ed495698864f method=POST path=/api/predict-keypoints status=200 duration_ms=279.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.0 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=57daafc7-b531-4adb-b9d0-fce4b78e29b2 method=POST path=/api/predict-keypoints status=200 duration_ms=280.1 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=54c6731a-6b59-476a-a325-b2aa6454e35b method=POST path=/api/predict-keypoints status=200 duration_ms=280.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7e5894af-46c5-438c-a08e-d9cf0a1b4cc2 method=POST path=/api/predict-keypoints status=200 duration_ms=330.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=14109717-cb06-47e0-9d1d-4a746511cf29 method=GET path=/readyz status=200 duration_ms=50.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:36242 - "GET /readyz HTTP/1.1" 200 OK
+request_id=fe5018a0-a84a-42e9-a0b1-2937e41e2ca8 method=POST path=/api/predict-keypoints status=200 duration_ms=96.3 model_version=lstm_150.pt error_type=- preprocess_ms=7.7 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=15828acc-ccad-4843-92a7-5694fa7be11b method=POST path=/api/predict-keypoints status=200 duration_ms=90.4 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=19.1 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0c09e3bd-8759-4f92-94e6-43e550eaa19a method=POST path=/api/predict-keypoints status=200 duration_ms=277.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c95658df-f111-49fb-b8d6-101e338262cf method=POST path=/api/predict-keypoints status=200 duration_ms=250.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c9915b6d-bf70-42a5-8c34-397f458e8928 method=POST path=/api/predict-keypoints status=200 duration_ms=294.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=79fa0df9-c0f5-4e5b-9c1d-c8cb7532cc18 method=POST path=/api/predict-keypoints status=200 duration_ms=329.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cb42fff0-cecf-4773-b173-b5e60f55bd06 method=POST path=/api/predict-keypoints status=200 duration_ms=329.6 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=06ddc3b7-88a1-4ed0-a8de-336faafd8bd3 method=POST path=/api/predict-keypoints status=200 duration_ms=110.0 model_version=lstm_150.pt error_type=- preprocess_ms=21.9 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e15a2e38-a1d6-4f8c-b408-d925e7cf5a8e method=POST path=/api/predict-keypoints status=200 duration_ms=110.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=15.7 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3e181c62-f09c-4120-9e99-db4aadd0f024 method=POST path=/api/predict-keypoints status=200 duration_ms=300.6 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f6e5f91a-4fb8-43a7-b1de-d7a17cd42914 method=POST path=/api/predict-keypoints status=200 duration_ms=92.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=280206b9-0c9b-41ea-a513-e5dcdd963973 method=POST path=/api/predict-keypoints status=200 duration_ms=92.8 model_version=lstm_150.pt error_type=- preprocess_ms=9.8 infer_ms=18.1 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=be2a5969-274a-430b-86df-5060936e4711 method=POST path=/api/predict-keypoints status=200 duration_ms=320.4 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=52c78118-e423-4d7d-9845-643bab1cf819 method=POST path=/api/predict-keypoints status=200 duration_ms=274.3 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=85886c8c-e686-42f1-9088-ae80fd95b172 method=POST path=/api/predict-keypoints status=200 duration_ms=93.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=add3f0c3-74da-4c66-971d-db612e826fb7 method=POST path=/api/predict-keypoints status=200 duration_ms=138.4 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8081af8c-b7b6-4cd5-9f7f-e85aeef92100 method=POST path=/api/predict-keypoints status=200 duration_ms=381.4 model_version=lstm_150.pt error_type=- preprocess_ms=9.9 infer_ms=18.2 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=acecbbe2-4887-40b2-9a7c-603b5f0d7429 method=POST path=/api/predict-keypoints status=200 duration_ms=283.0 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cda2623c-10d0-4bb9-9001-a4209c8f26ab method=POST path=/api/predict-keypoints status=200 duration_ms=283.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=15.6 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=368ffa29-008c-4720-933b-dbad28b57455 method=POST path=/api/predict-keypoints status=200 duration_ms=283.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5240ef2f-5972-4de5-9a2c-3be34a0834b0 method=POST path=/api/predict-keypoints status=200 duration_ms=332.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=15.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f9927a6e-9805-4467-b1f9-252d0f657888 method=POST path=/api/predict-keypoints status=200 duration_ms=93.7 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=795ae06d-75b7-438f-9d0e-948f88a43ba8 method=POST path=/api/predict-keypoints status=200 duration_ms=94.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3a9624fd-a09c-4a62-92b4-328951d2b901 method=POST path=/api/predict-keypoints status=200 duration_ms=283.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=18.1 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=09888393-b49e-4f30-a2c3-d3a5d3818ee5 method=POST path=/api/predict-keypoints status=200 duration_ms=241.5 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=19.6 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=70b3e3b2-cfe3-4cd7-9bad-c55966631786 method=POST path=/api/predict-keypoints status=200 duration_ms=280.6 model_version=lstm_150.pt error_type=- preprocess_ms=7.5 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=90730698-17a5-4a81-921e-e0a506e02832 method=POST path=/api/predict-keypoints status=200 duration_ms=280.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9fd0ca5b-fcb1-4435-a646-e9e309365cb4 method=POST path=/api/predict-keypoints status=200 duration_ms=328.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=15.8 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dee5a3b3-f9eb-4670-8a16-547690a0e522 method=POST path=/api/predict-keypoints status=200 duration_ms=90.8 model_version=lstm_150.pt error_type=- preprocess_ms=7.6 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=53c60be2-90d3-4db5-a27d-0723a546aa82 method=POST path=/api/predict-keypoints status=200 duration_ms=134.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.7 infer_ms=18.0 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8874d2a6-a19c-4f86-90f7-81ee2e83e821 method=POST path=/api/predict-keypoints status=200 duration_ms=233.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1b122b99-50db-4e6d-9bb0-ad4df2d2d514 method=POST path=/api/predict-keypoints status=200 duration_ms=234.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.6 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ca539509-3ca5-4411-9e6e-92fa20286753 method=POST path=/api/predict-keypoints status=200 duration_ms=279.6 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=15.9 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3a4bdf33-634b-4226-a564-f60a9f661686 method=POST path=/api/predict-keypoints status=200 duration_ms=279.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d66a51d7-7230-4f1e-8520-293bace773c0 method=POST path=/api/predict-keypoints status=200 duration_ms=326.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=76794cda-d7ce-4401-b225-3c494ed864c7 method=GET path=/healthz status=200 duration_ms=2.1 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:49708 - "GET /healthz HTTP/1.1" 200 OK
+request_id=ed84948c-e8ed-4b3b-88be-f53884203a4a method=POST path=/api/predict-keypoints status=200 duration_ms=98.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bccddcc9-1a64-470e-a595-70289a01c20f method=POST path=/api/predict-keypoints status=200 duration_ms=285.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=145089d5-c337-4ab3-a7d3-d5bf7e5703ac method=POST path=/api/predict-keypoints status=200 duration_ms=46.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.1 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=25f643c9-4a23-426f-b3d7-f4c20ea8493c method=POST path=/api/predict-keypoints status=200 duration_ms=92.0 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0cee6608-21e8-44aa-a28d-c61072d143fd method=POST path=/api/predict-keypoints status=200 duration_ms=111.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=eddb2b14-f059-4966-907e-4a5c1e7ad8c4 method=POST path=/api/predict-keypoints status=200 duration_ms=237.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=36afcffd-f4bc-4e01-bd25-e06812259167 method=POST path=/api/predict-keypoints status=200 duration_ms=234.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=994a74c6-cb22-4a99-bb41-622c3a2a3204 method=POST path=/api/predict-keypoints status=200 duration_ms=289.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=61677cd7-f769-44a6-a06e-b94b0d88bcaa method=POST path=/api/predict-keypoints status=200 duration_ms=289.8 model_version=lstm_150.pt error_type=- preprocess_ms=12.7 infer_ms=20.2 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d9eec044-01bb-41b8-895b-9db2a6e8e3b3 method=POST path=/api/predict-keypoints status=200 duration_ms=336.4 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4b32d09d-b58e-473b-b505-e5dc61465180 method=POST path=/api/predict-keypoints status=200 duration_ms=283.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=869fe620-a780-42fc-a094-71a0d2d21e2f method=POST path=/api/predict-keypoints status=200 duration_ms=283.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.9 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ace97aee-264d-4a49-9159-16c8da5c27cf method=GET path=/readyz status=200 duration_ms=3.9 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:49722 - "GET /readyz HTTP/1.1" 200 OK
+request_id=c4fdda71-10b7-41c1-a727-54fa67ad8d7c method=POST path=/api/predict-keypoints status=200 duration_ms=92.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=65461315-564d-4bc4-a0eb-2e707f4b0f1d method=POST path=/api/predict-keypoints status=200 duration_ms=92.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4dd1d665-bd25-43bb-8dd9-a71640b4af51 method=POST path=/api/predict-keypoints status=200 duration_ms=287.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=20771feb-0bf5-4fcf-b6bc-71c2fcf9c2c0 method=POST path=/api/predict-keypoints status=200 duration_ms=93.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3b430047-453c-46ee-9378-d4e04ff60bcf method=POST path=/api/predict-keypoints status=200 duration_ms=94.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=edd2cd5e-7e54-4402-97d2-1460acc1238f method=POST path=/api/predict-keypoints status=200 duration_ms=50.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=492ce579-ac07-4bb4-a414-43d33523b83b method=POST path=/api/predict-keypoints status=200 duration_ms=238.6 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=847ac77d-0b44-4b10-8f6b-9e526377aee2 method=POST path=/api/predict-keypoints status=200 duration_ms=48.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8dbc6b7f-a548-462a-be21-3c8327db961b method=POST path=/api/predict-keypoints status=200 duration_ms=121.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.4 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5c80c552-28f8-4450-a8a7-17eaa872f32f method=POST path=/api/predict-keypoints status=200 duration_ms=320.1 model_version=lstm_150.pt error_type=- preprocess_ms=159.5 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=48fce2db-dc6c-451b-ab01-8af92e07999a method=POST path=/api/predict-keypoints status=200 duration_ms=263.0 model_version=lstm_150.pt error_type=- preprocess_ms=13.1 infer_ms=22.0 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=93270741-297c-4eef-a383-fbd8a7a58c59 method=POST path=/api/predict-keypoints status=200 duration_ms=166.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.9 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bf428dcf-d389-471b-95c3-13199b5b494c method=POST path=/api/predict-keypoints status=200 duration_ms=166.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.9 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3ccc7ae3-de98-4873-a8a3-8af1cab6425c method=POST path=/api/predict-keypoints status=200 duration_ms=369.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=18.8 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=412f36f4-bb06-463c-a0da-df6b3f7f13a3 method=POST path=/api/predict-keypoints status=200 duration_ms=251.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f5bb5715-754c-489f-8265-1a4b1f99c57d method=POST path=/api/predict-keypoints status=200 duration_ms=95.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0c781920-374c-4143-9f47-17799e421710 method=POST path=/api/predict-keypoints status=200 duration_ms=141.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9d3ea0e9-c512-49fa-ad31-abd937607cac method=POST path=/api/predict-keypoints status=200 duration_ms=330.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2a028a33-b3ce-4406-90a6-d9e67c2c85a0 method=POST path=/api/predict-keypoints status=200 duration_ms=94.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8b8702d9-a12e-4d8d-9e12-1812854cfd4b method=POST path=/api/predict-keypoints status=200 duration_ms=94.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e26232df-cd06-442a-8871-773ca7a0e986 method=POST path=/api/predict-keypoints status=200 duration_ms=278.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8fbf7059-ec89-4e55-b1e6-0b9be75061f9 method=POST path=/api/predict-keypoints status=200 duration_ms=229.7 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=60b6122e-1fcb-492b-bc7f-a08c7d7cbf63 method=POST path=/api/predict-keypoints status=200 duration_ms=94.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=eb079ec0-c24a-400f-94f3-73930078d205 method=POST path=/api/predict-keypoints status=200 duration_ms=250.4 model_version=lstm_150.pt error_type=- preprocess_ms=10.1 infer_ms=19.0 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dc1ad848-cc54-4af0-9088-61a251ac4af8 method=POST path=/api/predict-keypoints status=200 duration_ms=299.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=83319482-5a7d-4326-abfc-cc7d98624d68 method=POST path=/api/predict-keypoints status=200 duration_ms=292.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4eeb86e1-a84a-4264-9674-5162b3da18a1 method=POST path=/api/predict-keypoints status=200 duration_ms=292.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=19.7 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f57bf9e6-c8a8-4a9e-b0fe-d3c23b43d64f method=POST path=/api/predict-keypoints status=200 duration_ms=340.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=13752a0c-3af2-4f8c-8d81-9f36201f2dec method=POST path=/api/predict-keypoints status=200 duration_ms=142.1 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=19.5 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d1528f05-e916-45c0-b441-8a4a90f0dc45 method=POST path=/api/predict-keypoints status=200 duration_ms=142.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=aed737ab-a6a3-407b-821d-82b9b69e936c method=POST path=/api/predict-keypoints status=200 duration_ms=223.8 model_version=lstm_150.pt error_type=- preprocess_ms=12.8 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6546cbe6-5423-4739-8cd8-2fbc64c24aa8 method=POST path=/api/predict-keypoints status=200 duration_ms=143.2 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c9078d16-0311-4b95-889a-1d30d58a1f64 method=POST path=/api/predict-keypoints status=200 duration_ms=143.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d18566fa-f840-4c0c-a52e-771c5f5c341d method=POST path=/api/predict-keypoints status=200 duration_ms=227.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b0440a48-4602-4b19-b8e9-eeee004bb0df method=POST path=/api/predict-keypoints status=200 duration_ms=273.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bead87a9-f8a8-4a79-9ea6-5c615703b275 method=POST path=/api/predict-keypoints status=200 duration_ms=143.4 model_version=lstm_150.pt error_type=- preprocess_ms=9.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bb5e2149-64af-4818-9a38-6081665b419b method=POST path=/api/predict-keypoints status=200 duration_ms=292.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.3 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3c2da927-53d2-48b7-b1de-87f378ba720f method=POST path=/api/predict-keypoints status=200 duration_ms=293.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9f0544d4-2c93-49f5-919d-fbee6b92833e method=POST path=/api/predict-keypoints status=200 duration_ms=323.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=19.6 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c118af9d-3df6-4643-a3ff-b8737b0a186b method=POST path=/api/predict-keypoints status=200 duration_ms=323.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6bce3980-41f4-432b-9755-4a27ddf5e43c method=POST path=/api/predict-keypoints status=200 duration_ms=323.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3f01aad8-7e3f-450a-94ba-db90860fb2ae method=POST path=/api/predict-keypoints status=200 duration_ms=237.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=02390b48-b24c-41dd-a143-76a70d26add5 method=POST path=/api/predict-keypoints status=200 duration_ms=237.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.9 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3d098fc7-b17d-4767-ac66-a07b1cf60d87 method=POST path=/api/predict-keypoints status=200 duration_ms=125.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=31f9cca9-2f56-4e3c-ae6c-a2ded632a0fc method=POST path=/api/predict-keypoints status=200 duration_ms=171.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f780c236-c379-4b3a-a75e-a398aa075606 method=POST path=/api/predict-keypoints status=200 duration_ms=223.6 model_version=lstm_150.pt error_type=- preprocess_ms=9.3 infer_ms=18.7 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=912bd982-f189-4c41-8984-51801c5e01dc method=POST path=/api/predict-keypoints status=200 duration_ms=206.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=924550ad-7063-4866-9730-1718e110a03a method=POST path=/api/predict-keypoints status=200 duration_ms=256.0 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=18.5 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5f3f5f99-320e-41cb-8480-a3e344fdaa0e method=POST path=/api/predict-keypoints status=200 duration_ms=355.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=21.1 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=14db8360-53fb-47bc-878e-4d8b63c409a6 method=POST path=/api/predict-keypoints status=200 duration_ms=355.7 model_version=lstm_150.pt error_type=- preprocess_ms=14.3 infer_ms=22.0 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d85a35e5-523b-4a13-ab63-81b7c1bc0bff method=GET path=/readyz status=200 duration_ms=5.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:49724 - "GET /readyz HTTP/1.1" 200 OK
+request_id=6d64811b-f6a5-4593-8284-d23e762728f6 method=POST path=/api/predict-keypoints status=200 duration_ms=383.2 model_version=lstm_150.pt error_type=- preprocess_ms=14.3 infer_ms=23.0 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2befed7b-e7b3-4fca-9716-b268dffd1e7c method=POST path=/api/predict-keypoints status=200 duration_ms=401.4 model_version=lstm_150.pt error_type=- preprocess_ms=15.1 infer_ms=21.9 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fe1f8150-57a4-47a7-a12d-71587720eda0 method=POST path=/api/predict-keypoints status=200 duration_ms=401.9 model_version=lstm_150.pt error_type=- preprocess_ms=13.9 infer_ms=21.4 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=30caa2f7-7c3d-4179-99df-9100395f14aa method=POST path=/api/predict-keypoints status=200 duration_ms=386.4 model_version=lstm_150.pt error_type=- preprocess_ms=13.8 infer_ms=18.8 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=194a96b5-706a-4cac-9ae1-961aaa6c42c7 method=POST path=/api/predict-keypoints status=200 duration_ms=386.7 model_version=lstm_150.pt error_type=- preprocess_ms=14.8 infer_ms=20.5 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1d86da7f-aa46-4351-b4cb-09c4daee1f6f method=POST path=/api/predict-keypoints status=200 duration_ms=386.9 model_version=lstm_150.pt error_type=- preprocess_ms=7.7 infer_ms=15.6 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2c4b073f-8d99-4741-8912-7a44768e29fb method=POST path=/api/predict-keypoints status=200 duration_ms=93.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3661476f-f1b1-42ac-b186-a7eead06e2e6 method=POST path=/api/predict-keypoints status=200 duration_ms=95.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b61261fd-ce83-4dd9-94af-a60b96dd5c0c method=POST path=/api/predict-keypoints status=200 duration_ms=185.1 model_version=lstm_150.pt error_type=- preprocess_ms=10.0 infer_ms=18.4 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=26f18e79-4ebc-46c5-8c17-6f4b060fef70 method=POST path=/api/predict-keypoints status=200 duration_ms=412.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=18.4 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3ebdee93-cb24-4728-ab0e-412fe8719ce5 method=POST path=/api/predict-keypoints status=200 duration_ms=433.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e2918357-ec96-45fc-8e7b-f798e985d7bb method=POST path=/api/predict-keypoints status=200 duration_ms=297.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=18.8 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=10f73056-f19d-486f-a5b7-e3eed2891fbd method=POST path=/api/predict-keypoints status=200 duration_ms=340.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=48082fba-d4ae-455b-9d4a-2e72475a1390 method=POST path=/api/predict-keypoints status=200 duration_ms=542.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b091eb71-e0cd-428f-8e8e-d660494f91af method=POST path=/api/predict-keypoints status=200 duration_ms=141.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5f29687e-41f0-4c38-b489-bcc65191b167 method=POST path=/api/predict-keypoints status=200 duration_ms=141.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a189e7f0-b415-4f7d-a347-a0cb25c3b518 method=POST path=/api/predict-keypoints status=200 duration_ms=142.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cc910474-03ff-4643-a6e8-5d585f9beaba method=POST path=/api/predict-keypoints status=200 duration_ms=243.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8947a2e4-b5a4-4f7c-a335-206b3dbb3ea6 method=POST path=/api/predict-keypoints status=200 duration_ms=259.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4e3c92e8-a38e-4cc1-ad77-f6f39da356c8 method=POST path=/api/predict-keypoints status=200 duration_ms=378.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3c982cd9-a789-4b25-b4b6-0a0a9666e1c9 method=POST path=/api/predict-keypoints status=200 duration_ms=379.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6d77d8dc-1143-4b2d-9c89-d87d3b0aa515 method=POST path=/api/predict-keypoints status=200 duration_ms=284.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8314f846-fbb6-4f46-88bd-7b4a14474b97 method=POST path=/api/predict-keypoints status=200 duration_ms=241.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f5cc6ed6-0861-4fca-8fdf-d925b1ca55c3 method=POST path=/api/predict-keypoints status=200 duration_ms=241.6 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d5940f7f-2047-4176-a5f6-9e78640a6c9d method=POST path=/api/predict-keypoints status=200 duration_ms=61.5 model_version=lstm_150.pt error_type=- preprocess_ms=11.1 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8798abad-77a0-434b-84da-1c29f3e9c8f9 method=POST path=/api/predict-keypoints status=200 duration_ms=107.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=51c2b536-b1c2-4ba4-b1c1-a395e2f9b532 method=POST path=/api/predict-keypoints status=200 duration_ms=302.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=18.7 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=afffcd58-cffa-4c89-8a2b-748aa8ff4741 method=POST path=/api/predict-keypoints status=200 duration_ms=291.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=18.6 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=314737b8-ec38-4a85-a8d6-bf09088ba6c2 method=POST path=/api/predict-keypoints status=200 duration_ms=291.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7840eaec-acad-4855-9228-25e1e335e086 method=POST path=/api/predict-keypoints status=200 duration_ms=291.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=631dbc70-ad71-42b7-8fde-cb4e688c1eb9 method=POST path=/api/predict-keypoints status=200 duration_ms=94.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=84d570fd-7dad-410e-b0a1-d484dca9f170 method=POST path=/api/predict-keypoints status=200 duration_ms=94.5 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ed5e3ab3-a17d-4a13-8c34-8bea85ab926a method=POST path=/api/predict-keypoints status=200 duration_ms=116.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a68f67f4-5a8a-4af0-99c5-8f5ce4f8e613 method=POST path=/api/predict-keypoints status=200 duration_ms=290.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=18.2 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=37bf6d20-c018-45da-9a21-d80c160aef2f method=POST path=/api/predict-keypoints status=200 duration_ms=338.0 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=75db69f5-c0f8-4978-82da-a2ea9e233432 method=GET path=/healthz status=200 duration_ms=2.8 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:34804 - "GET /healthz HTTP/1.1" 200 OK
+request_id=adc1f7d6-739b-4fe7-8ff3-55bc4a659f7a method=POST path=/api/predict-keypoints status=200 duration_ms=298.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8a1c01c4-6a9b-42cd-aaa5-eccee9696cac method=POST path=/api/predict-keypoints status=200 duration_ms=298.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.8 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0b431f63-816b-4169-82c3-4116a6b9ee02 method=POST path=/api/predict-keypoints status=200 duration_ms=352.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3859de4b-98a4-41f3-ad67-7747167b25c1 method=POST path=/api/predict-keypoints status=200 duration_ms=302.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f5886912-7892-4f76-ac2d-37c11660307d method=POST path=/api/predict-keypoints status=200 duration_ms=302.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=174.4 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=23fd64f1-9ce6-444d-ad8c-7ff910a5565a method=POST path=/api/predict-keypoints status=200 duration_ms=135.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=91d224c0-e251-4247-b147-d6b96e13dece method=POST path=/api/predict-keypoints status=200 duration_ms=136.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fa425aac-1192-4012-9ce1-45753a8f5c04 method=POST path=/api/predict-keypoints status=200 duration_ms=136.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=155218ba-3362-44c7-8d9d-0cd74e14975f method=POST path=/api/predict-keypoints status=200 duration_ms=281.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=19.4 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0423aa53-4bee-444f-8d07-539de24b9d8e method=POST path=/api/predict-keypoints status=200 duration_ms=329.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dab9fad7-8fa9-432e-899c-5a23eca2c569 method=GET path=/readyz status=200 duration_ms=47.0 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:34814 - "GET /readyz HTTP/1.1" 200 OK
+request_id=e3890e44-36b2-40c6-b31a-1cfc47ef6dc6 method=POST path=/api/predict-keypoints status=200 duration_ms=337.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b34544e3-206e-4ab9-bcf3-8f5701c058be method=POST path=/api/predict-keypoints status=200 duration_ms=337.6 model_version=lstm_150.pt error_type=- preprocess_ms=10.1 infer_ms=19.0 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0325002c-8a4e-4d90-9e37-d6a25f893453 method=POST path=/api/predict-keypoints status=200 duration_ms=337.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=82124865-fbd3-4dfb-93b4-cc1df56a03aa method=POST path=/api/predict-keypoints status=200 duration_ms=94.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.6 serialize_ms=0.2
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f2a35a8d-4285-46dd-8ee3-a21415a2efd5 method=POST path=/api/predict-keypoints status=200 duration_ms=95.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=25c31b14-6be3-48ea-915b-3664bd239ca4 method=POST path=/api/predict-keypoints status=200 duration_ms=256.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=21.0 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c3e604ce-4c17-4f1a-a0f4-77ac57bea6d3 method=POST path=/api/predict-keypoints status=200 duration_ms=359.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=70a6ccc2-e85b-4577-8c76-7bfc3fff233b method=POST path=/api/predict-keypoints status=200 duration_ms=359.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=83c252a5-3d71-4119-a8a1-1ed6a1aa710b method=POST path=/api/predict-keypoints status=200 duration_ms=359.6 model_version=lstm_150.pt error_type=- preprocess_ms=11.0 infer_ms=28.3 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=210b8b64-63b2-4cb1-8a71-dc45a5e3b43d method=POST path=/api/predict-keypoints status=200 duration_ms=359.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9e2b8368-f069-479a-aceb-6768ca0d595b method=POST path=/api/predict-keypoints status=200 duration_ms=290.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cb11d372-3f25-47f6-9f28-f199c94090cd method=POST path=/api/predict-keypoints status=200 duration_ms=290.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=18.2 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=22148d0b-9ccf-40a7-8727-33ca9d8c9fe8 method=POST path=/api/predict-keypoints status=200 duration_ms=290.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.3 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=559d1c16-fca1-4127-a115-c013708730aa method=POST path=/api/predict-keypoints status=200 duration_ms=51.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b8654a6f-2eac-46c8-820f-52cf5e7d4bcf method=POST path=/api/predict-keypoints status=200 duration_ms=242.6 model_version=lstm_150.pt error_type=- preprocess_ms=10.3 infer_ms=18.6 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a5e8c541-7b91-46f8-b04f-232bb4e7f9c5 method=POST path=/api/predict-keypoints status=200 duration_ms=72.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3c166290-54d6-4883-83c4-33794e4cb499 method=POST path=/api/predict-keypoints status=200 duration_ms=123.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=22.1 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5b67c76a-0efe-4c87-8757-967b0e52ea86 method=POST path=/api/predict-keypoints status=200 duration_ms=317.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a7b67e6a-331d-45d2-ac84-8409b8a2d00d method=POST path=/api/predict-keypoints status=200 duration_ms=293.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f3d28bad-8488-4d29-b42b-ef9a5d6cdd8e method=POST path=/api/predict-keypoints status=200 duration_ms=134.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5434ef50-2de3-4309-abb2-cc2104c22774 method=POST path=/api/predict-keypoints status=200 duration_ms=134.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.1 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ceecfd29-75a7-4701-93fa-e409685941d8 method=POST path=/api/predict-keypoints status=200 duration_ms=236.5 model_version=lstm_150.pt error_type=- preprocess_ms=9.3 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b6ab75e6-1da9-4751-9297-357f279ee1ba method=POST path=/api/predict-keypoints status=200 duration_ms=324.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6f9618ba-2acd-4eba-897d-d7fca30e83eb method=POST path=/api/predict-keypoints status=200 duration_ms=324.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=317c4636-6a34-49f3-b155-cef491f413a2 method=POST path=/api/predict-keypoints status=200 duration_ms=325.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=338886ff-5977-4e7d-afda-5cce81fe4189 method=POST path=/api/predict-keypoints status=200 duration_ms=513.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2b5dc028-70cd-436e-9724-7f8a44c92e13 method=POST path=/api/predict-keypoints status=200 duration_ms=96.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a7d57646-6e5d-4522-bdf9-4c80404beb05 method=POST path=/api/predict-keypoints status=200 duration_ms=288.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=316b58d8-85ac-462a-8f7c-d18423431472 method=POST path=/api/predict-keypoints status=200 duration_ms=285.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f08d8cec-dd52-484f-bb22-3f6e8da359dc method=POST path=/api/predict-keypoints status=200 duration_ms=285.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b1f18660-7408-46c3-b3d9-812dace65453 method=POST path=/api/predict-keypoints status=200 duration_ms=337.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=18.7 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5e69d900-bfe4-4d98-9e41-05bb28277293 method=POST path=/api/predict-keypoints status=200 duration_ms=340.0 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=18.5 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a70d1268-21d0-4832-9295-1c121fc2a5c3 method=POST path=/api/predict-keypoints status=200 duration_ms=95.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5eed7dd5-5ad7-4247-9f11-af35c7715f09 method=POST path=/api/predict-keypoints status=200 duration_ms=95.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4df9bf8d-42fa-4e3f-97d7-c36735e33b0d method=POST path=/api/predict-keypoints status=200 duration_ms=291.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b07e9a8a-716d-48c9-8093-80b2a5cc9a7f method=POST path=/api/predict-keypoints status=200 duration_ms=91.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8af8ff52-575f-41cc-b926-8301eb58aff2 method=POST path=/api/predict-keypoints status=200 duration_ms=91.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.9 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b7d9b550-c7da-4963-aa6c-a4f63960a441 method=POST path=/api/predict-keypoints status=200 duration_ms=221.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.6 serialize_ms=0.2
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7fe83796-c964-4862-8c4b-26e8440c8156 method=POST path=/api/predict-keypoints status=200 duration_ms=267.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8c28b536-4f3a-4e0b-a191-a9bcac80d294 method=POST path=/api/predict-keypoints status=200 duration_ms=101.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=20.0 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b89ce8af-9c9d-491e-9e21-4da511dd4bf9 method=POST path=/api/predict-keypoints status=200 duration_ms=99.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=18.6 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f3d5a1b0-595b-4e6b-aaf1-fe0bbfa88052 method=POST path=/api/predict-keypoints status=200 duration_ms=301.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d4bdde8b-e702-4b9d-95db-6091e2acb068 method=POST path=/api/predict-keypoints status=200 duration_ms=122.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9e34a6f2-6f2f-4831-aa57-dba7261b0baa method=POST path=/api/predict-keypoints status=200 duration_ms=96.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=770f1d28-a8e6-4072-97bb-dd508a7bbe68 method=POST path=/api/predict-keypoints status=200 duration_ms=287.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=19.0 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cb5abad8-17e1-4fb1-a051-9a30ab2a355c method=POST path=/api/predict-keypoints status=200 duration_ms=288.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.3 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f04fc4ef-48b1-42ad-9526-65d5b1ba2f3c method=POST path=/api/predict-keypoints status=200 duration_ms=237.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=521a125f-965e-4031-9a76-680d4d1b4ba8 method=POST path=/api/predict-keypoints status=200 duration_ms=238.1 model_version=lstm_150.pt error_type=- preprocess_ms=9.3 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c3eaec85-082b-4837-9513-fc6f1487de7e method=POST path=/api/predict-keypoints status=200 duration_ms=292.2 model_version=lstm_150.pt error_type=- preprocess_ms=10.3 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=437ef28a-1fe4-4da2-a037-0e8ebb044738 method=GET path=/readyz status=200 duration_ms=53.8 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:34826 - "GET /readyz HTTP/1.1" 200 OK
+request_id=fb182bc7-67e8-42df-968a-3b9b69a1829b method=POST path=/api/predict-keypoints status=200 duration_ms=101.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=84e63c50-2440-4168-9612-d423954e7f90 method=POST path=/api/predict-keypoints status=200 duration_ms=300.0 model_version=lstm_150.pt error_type=- preprocess_ms=161.8 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4cdba899-07f1-4462-8f0f-fd36e2c6d260 method=POST path=/api/predict-keypoints status=200 duration_ms=95.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=18.8 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e0607268-7abb-4758-816c-1b1dc3e9347f method=POST path=/api/predict-keypoints status=200 duration_ms=96.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=44167155-9556-4bcd-83cb-0b5f1a62b48d method=POST path=/api/predict-keypoints status=200 duration_ms=142.2 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d77d238e-8e80-45bf-b5f5-a5b83df18584 method=POST path=/api/predict-keypoints status=200 duration_ms=235.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c8a6dc25-0bac-49ed-8d10-67ae67de609a method=POST path=/api/predict-keypoints status=200 duration_ms=101.0 model_version=lstm_150.pt error_type=- preprocess_ms=11.3 infer_ms=20.8 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b799fc18-0324-4eaf-99b4-aa4799ca774c method=POST path=/api/predict-keypoints status=200 duration_ms=101.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=456ef905-7ad3-4878-9623-f887ba976c72 method=POST path=/api/predict-keypoints status=200 duration_ms=293.8 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=22.3 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=45cd369d-7a33-48a5-a331-94af8b7c1005 method=POST path=/api/predict-keypoints status=200 duration_ms=342.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d61591a0-ecc6-4b36-b291-36ccfd92ac6f method=POST path=/api/predict-keypoints status=200 duration_ms=96.4 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8304be49-dadb-4f3f-8457-e020085d5243 method=POST path=/api/predict-keypoints status=200 duration_ms=107.7 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=137bd4eb-ff58-4276-8308-169fd6957148 method=POST path=/api/predict-keypoints status=200 duration_ms=300.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a6a7c853-b8c4-49b6-87ab-0ded660a380d method=POST path=/api/predict-keypoints status=200 duration_ms=289.4 model_version=lstm_150.pt error_type=- preprocess_ms=9.8 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b9d88dca-d5b3-4f18-93c9-21176f9bea0d method=POST path=/api/predict-keypoints status=200 duration_ms=289.7 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6d1c869b-ce03-40cb-8123-90398283f230 method=POST path=/api/predict-keypoints status=200 duration_ms=289.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bbc61cf2-7f38-4678-963c-71eab71422d7 method=POST path=/api/predict-keypoints status=200 duration_ms=334.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=827983c7-3ebe-4dae-a497-3d5fb0a23d54 method=POST path=/api/predict-keypoints status=200 duration_ms=95.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c04acbe0-33e4-4abd-b9d1-63af5a567be2 method=POST path=/api/predict-keypoints status=200 duration_ms=98.6 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=80156651-a146-427a-967f-044ab38779b5 method=POST path=/api/predict-keypoints status=200 duration_ms=398.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2d78b97f-86ca-4369-bc7b-c6d2ccd4db92 method=POST path=/api/predict-keypoints status=200 duration_ms=291.6 model_version=lstm_150.pt error_type=- preprocess_ms=9.8 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=41bc8d5c-335e-4ea8-b0f2-3fe400639a1a method=POST path=/api/predict-keypoints status=200 duration_ms=292.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35632 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5cb5f1bc-9ab5-41c0-89e7-3824e952a4fe method=POST path=/api/predict-keypoints status=200 duration_ms=691.1 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:35644 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3c075091-3024-474b-91d3-e6d932e0e317 method=POST path=/api/predict-keypoints status=200 duration_ms=341.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:35634 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1d04173a-5649-42ca-a4d5-02c2ba3b8dce method=POST path=/api/predict-keypoints status=200 duration_ms=92.8 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=15.8 serialize_ms=0.1
+INFO:     127.0.0.1:35616 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ca577885-7aad-4db9-b65e-d7c500b995c5 method=POST path=/api/predict-keypoints status=200 duration_ms=112.9 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=18.0 serialize_ms=0.1
+INFO:     127.0.0.1:35624 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ae04df8d-e5a4-4a83-863a-53816b60c69b method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38594 - "GET /healthz HTTP/1.1" 200 OK
+request_id=87d76e32-d127-4a7a-9336-1ce8c1316066 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38600 - "GET /readyz HTTP/1.1" 200 OK
+request_id=192b35c2-c390-4bf6-9155-61767a11e36f method=POST path=/api/predict-keypoints status=200 duration_ms=47.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=16.2 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=83c8f845-4c9f-424d-aedc-de8cc761a595 method=POST path=/api/predict-keypoints status=200 duration_ms=237.8 model_version=lstm_150.pt error_type=- preprocess_ms=7.8 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5ee1ee38-5d36-48a8-b002-fa66b8fd3e10 method=POST path=/api/predict-keypoints status=200 duration_ms=433.5 model_version=lstm_150.pt error_type=- preprocess_ms=9.4 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cfd0abd0-4259-4368-b1ac-52f2a3cc6e98 method=POST path=/api/predict-keypoints status=200 duration_ms=292.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2bc4b5bb-7c96-4275-a47e-cf126c6d3de2 method=POST path=/api/predict-keypoints status=200 duration_ms=345.8 model_version=lstm_150.pt error_type=- preprocess_ms=12.3 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ecbc5605-76e2-457a-a352-a442384df475 method=POST path=/api/predict-keypoints status=200 duration_ms=394.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.4 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7c202558-1ccf-4816-9943-164b4495985e method=POST path=/api/predict-keypoints status=200 duration_ms=587.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3b5dc34b-5cc0-47eb-9b19-666e926c7a09 method=POST path=/api/predict-keypoints status=200 duration_ms=655.8 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=18.7 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=16d59dc3-06cd-47fa-8e97-72172d582ba2 method=POST path=/api/predict-keypoints status=200 duration_ms=657.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=18.0 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0c939e83-dc35-4b31-b496-fbe133d9a080 method=POST path=/api/predict-keypoints status=200 duration_ms=658.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b36aadbd-1118-40d3-8e03-218b8588c44a method=POST path=/api/predict-keypoints status=200 duration_ms=406.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2982e508-1a53-4595-b110-2240de75a99a method=POST path=/api/predict-keypoints status=200 duration_ms=406.8 model_version=lstm_150.pt error_type=- preprocess_ms=9.3 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7c94d686-f83e-45d6-9194-16ce340df24a method=POST path=/api/predict-keypoints status=200 duration_ms=609.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1aee3f87-95cd-4666-98bc-25c56f1754e6 method=POST path=/api/predict-keypoints status=200 duration_ms=585.5 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6c39806d-d005-48b6-8f9b-8fa7843e87d8 method=POST path=/api/predict-keypoints status=200 duration_ms=640.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1204615b-e577-4f8c-8f81-2738bb3a708b method=POST path=/api/predict-keypoints status=200 duration_ms=640.4 model_version=lstm_150.pt error_type=- preprocess_ms=9.4 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=87708ec7-7543-4b9e-8e24-ecb0f4d863a1 method=POST path=/api/predict-keypoints status=200 duration_ms=640.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=38292435-96a5-4c4e-892b-eb9d3786a975 method=GET path=/readyz status=200 duration_ms=6.9 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:38614 - "GET /readyz HTTP/1.1" 200 OK
+request_id=d8e6effe-0449-4f18-8f35-5c7b61154a39 method=POST path=/api/predict-keypoints status=200 duration_ms=484.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e49bea91-36fa-42a4-951e-90065097e6af method=POST path=/api/predict-keypoints status=200 duration_ms=141.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f62031e6-fa2f-48c9-87e1-a6131617e09e method=POST path=/api/predict-keypoints status=200 duration_ms=141.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=289af317-380b-4640-b09a-c912774547d1 method=POST path=/api/predict-keypoints status=200 duration_ms=335.6 model_version=lstm_150.pt error_type=- preprocess_ms=12.5 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2119a301-dad1-40de-aa7a-4ffed39469de method=POST path=/api/predict-keypoints status=200 duration_ms=380.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.3 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d9f51555-426a-47d8-b2f0-f3f19ed451a4 method=POST path=/api/predict-keypoints status=200 duration_ms=91.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1ee20db4-e4b8-4134-ac84-886e38c60e32 method=POST path=/api/predict-keypoints status=200 duration_ms=281.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f2751c3e-d2a5-454c-b568-21830dbdf178 method=POST path=/api/predict-keypoints status=200 duration_ms=536.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f0c4d76a-4068-42ad-8dec-8129b81c2556 method=POST path=/api/predict-keypoints status=200 duration_ms=651.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b64f07d1-d4e6-452a-905b-e1bbc3fec396 method=POST path=/api/predict-keypoints status=200 duration_ms=571.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.7 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=00cf9c31-91dd-4e24-8d8c-07557ff4b104 method=POST path=/api/predict-keypoints status=200 duration_ms=569.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ab6cea34-ef4a-4b71-93a8-045255619110 method=POST path=/api/predict-keypoints status=200 duration_ms=1443.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.9 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ce96bae6-e673-4bb4-af43-dc3001516646 method=POST path=/api/predict-keypoints status=200 duration_ms=1385.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=08f6e577-062b-4f76-a326-bc055d663281 method=GET path=/healthz status=200 duration_ms=0.6 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51028 - "GET /healthz HTTP/1.1" 200 OK
+request_id=d2c85766-bf3c-4660-835f-a80ea8a47afd method=POST path=/api/predict-keypoints status=200 duration_ms=1895.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=880601bc-49c6-41ef-9f0c-b57eac70dcc0 method=POST path=/api/predict-keypoints status=200 duration_ms=2589.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=15a796f1-adec-4a25-856b-62f87ca491fc method=POST path=/api/predict-keypoints status=200 duration_ms=2721.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dcb676fa-f8c1-459d-ba3f-58ba4c21a7f4 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51038 - "GET /readyz HTTP/1.1" 200 OK
+request_id=5d25def9-a456-4223-a608-6cc7715fe419 method=POST path=/api/predict-keypoints status=200 duration_ms=2889.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f79e9e12-9e26-49f6-bad4-ef169a5b8a1c method=POST path=/api/predict-keypoints status=200 duration_ms=3091.7 model_version=lstm_150.pt error_type=- preprocess_ms=13.8 infer_ms=21.2 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b10e21f3-e542-4658-b6b7-ecc2ba95c23f method=POST path=/api/predict-keypoints status=200 duration_ms=2391.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c3155fdd-d9d0-4a6c-975e-ebdd087c984a method=POST path=/api/predict-keypoints status=200 duration_ms=2699.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b81eb674-93ea-4fb6-9bb6-e53d751847a4 method=POST path=/api/predict-keypoints status=200 duration_ms=1699.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=328ca0a8-3830-46e3-87db-b0f4adb26ef6 method=POST path=/api/predict-keypoints status=200 duration_ms=1256.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=264c78ab-8b41-49d0-b82b-407abc323417 method=POST path=/api/predict-keypoints status=200 duration_ms=1420.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dd75d8ad-e8cc-4962-8f1b-69a8b0e0606f method=POST path=/api/predict-keypoints status=200 duration_ms=1173.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=db309572-a50b-450c-baf6-a17b14e901da method=POST path=/api/predict-keypoints status=200 duration_ms=751.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f2a13d2b-3bff-44e3-9b27-42ac51fd069b method=POST path=/api/predict-keypoints status=200 duration_ms=868.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7681d66a-02ea-4811-9a1e-8cc2f8cb8d53 method=POST path=/api/predict-keypoints status=200 duration_ms=865.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=efcdcf22-097b-4984-90a7-f7c87d29f413 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51048 - "GET /readyz HTTP/1.1" 200 OK
+request_id=680cd9c8-7669-47a5-b589-4334b2eee6ed method=POST path=/api/predict-keypoints status=200 duration_ms=1659.1 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d9807d89-3514-47f6-a690-5cd5e561b5fa method=POST path=/api/predict-keypoints status=200 duration_ms=1764.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=12d3a6e2-b974-4554-b2bd-0a6ae97a48d5 method=POST path=/api/predict-keypoints status=200 duration_ms=1810.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f4907d00-6dca-4b7c-80af-2f68019545c2 method=POST path=/api/predict-keypoints status=200 duration_ms=1960.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f6d86462-239c-44b9-ad09-8e99e723bfa4 method=POST path=/api/predict-keypoints status=200 duration_ms=2103.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bd43f0dd-9c83-4ce8-89d3-91a2e2072346 method=POST path=/api/predict-keypoints status=200 duration_ms=2051.2 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.5 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6334fec3-8b6d-41ec-9668-a2fff30f6deb method=POST path=/api/predict-keypoints status=200 duration_ms=2285.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=95327b0c-9459-4d72-91d7-a92bd8beec41 method=POST path=/api/predict-keypoints status=200 duration_ms=2152.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=21.0 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1474bed6-0c46-4867-ab91-62e626c9502e method=POST path=/api/predict-keypoints status=200 duration_ms=1930.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.0 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=60f8b0f2-32d9-4ae1-99f5-94b0d741941c method=POST path=/api/predict-keypoints status=200 duration_ms=1880.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e8f56ef7-3939-4449-bddb-f5305fb0cab5 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57440 - "GET /healthz HTTP/1.1" 200 OK
+request_id=9ecc556d-a1b3-4d76-aee9-0129a07d44da method=POST path=/api/predict-keypoints status=200 duration_ms=1416.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6f1b31fc-c6a5-46ea-8aa6-37cfd19d0af1 method=POST path=/api/predict-keypoints status=200 duration_ms=1519.1 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=65aaa602-5ced-49f0-a5ee-ac339f8983fd method=POST path=/api/predict-keypoints status=200 duration_ms=1563.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ebf57966-9cf0-4e51-ba9e-3f4a3e4bdb5d method=POST path=/api/predict-keypoints status=200 duration_ms=1418.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ef408043-4b86-4750-baed-98c11d0719d7 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57456 - "GET /readyz HTTP/1.1" 200 OK
+request_id=4cae202b-a6ae-4e4a-874f-32795aa0122d method=POST path=/api/predict-keypoints status=200 duration_ms=1109.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ce50637a-22b1-4222-8719-2cd92ebe6014 method=POST path=/api/predict-keypoints status=200 duration_ms=1373.4 model_version=lstm_150.pt error_type=- preprocess_ms=10.2 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3946c04f-fcbe-4e49-a30e-656552bda7a7 method=POST path=/api/predict-keypoints status=200 duration_ms=1322.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=aeca3184-b525-4866-b88c-e5dbef610c94 method=POST path=/api/predict-keypoints status=200 duration_ms=1293.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dacb2b9c-d3c2-48e8-aee3-c81ccb5b5caa method=POST path=/api/predict-keypoints status=200 duration_ms=1163.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=18.4 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=96cf1755-93f3-4626-b7a0-8780d096588a method=POST path=/api/predict-keypoints status=200 duration_ms=960.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=29dccf48-a8e9-473b-84e3-a2ae6fe10a7c method=POST path=/api/predict-keypoints status=200 duration_ms=746.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9d8984ef-2641-4ccd-a9e1-3114a2337554 method=POST path=/api/predict-keypoints status=200 duration_ms=695.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fdf331e9-51ac-4b08-a945-9ccea211990a method=POST path=/api/predict-keypoints status=200 duration_ms=1011.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=930890e3-7907-464e-9e7e-277bf6560c18 method=POST path=/api/predict-keypoints status=200 duration_ms=964.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ae20ec7c-eed8-4f6d-87ff-7e6044bfd8f0 method=POST path=/api/predict-keypoints status=200 duration_ms=500.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=09391715-5844-49c4-b664-c47900dba952 method=POST path=/api/predict-keypoints status=200 duration_ms=685.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=ae5a75ac-6d66-48bb-8a07-410bbe460c94 method=POST path=/api/predict-keypoints status=200 duration_ms=535.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fcd70029-3f9f-4a54-ba9b-bfd59cd0f4ec method=POST path=/api/predict-keypoints status=200 duration_ms=582.4 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=043b118f-7adb-44ea-9c98-775f412c69f9 method=POST path=/api/predict-keypoints status=200 duration_ms=780.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bca2a1ad-2e32-416d-bf31-46207a4a34e5 method=POST path=/api/predict-keypoints status=200 duration_ms=781.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a31b46af-44ab-4909-a79d-c3aa37d28c1a method=POST path=/api/predict-keypoints status=200 duration_ms=337.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=999c8df4-5bf9-4a4f-b8d4-a99e78457f75 method=POST path=/api/predict-keypoints status=200 duration_ms=382.9 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f10d7b13-8052-4fde-9252-85ec10e5edab method=POST path=/api/predict-keypoints status=200 duration_ms=286.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=82b1406b-481d-4aff-bc36-fbe1097df9c4 method=POST path=/api/predict-keypoints status=200 duration_ms=339.2 model_version=lstm_150.pt error_type=- preprocess_ms=14.0 infer_ms=22.2 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e89ad8ee-c395-4b1b-af09-ca0e050b0ef5 method=POST path=/api/predict-keypoints status=200 duration_ms=154.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c4cb62f1-c30b-4c34-9c09-3ca262b6e4c4 method=POST path=/api/predict-keypoints status=200 duration_ms=200.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bad08a83-790c-49fb-8d33-5220d7a7745e method=POST path=/api/predict-keypoints status=200 duration_ms=303.6 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4372c8fb-5b72-48c6-b333-ae2287dde0e5 method=POST path=/api/predict-keypoints status=200 duration_ms=299.8 model_version=lstm_150.pt error_type=- preprocess_ms=10.7 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=942d5e3b-69a7-4f3a-a5b2-31c4d0c385f0 method=POST path=/api/predict-keypoints status=200 duration_ms=110.8 model_version=lstm_150.pt error_type=- preprocess_ms=13.5 infer_ms=23.6 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0e1921d5-5ad6-4ee8-8ce6-819aef3b9ba1 method=POST path=/api/predict-keypoints status=200 duration_ms=330.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9608f95f-4cf8-40aa-a7d9-3e40621630fc method=POST path=/api/predict-keypoints status=200 duration_ms=309.2 model_version=lstm_150.pt error_type=- preprocess_ms=7.9 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=10a96479-877e-4288-9459-4f642554a82f method=POST path=/api/predict-keypoints status=200 duration_ms=356.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=58c451aa-1268-4910-8c7a-d1567e1dfd0c method=POST path=/api/predict-keypoints status=200 duration_ms=505.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=78908b2a-7396-4f75-b037-22c0b2a74a05 method=POST path=/api/predict-keypoints status=200 duration_ms=597.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5bc29e0e-c857-4886-a978-576c728edd12 method=GET path=/readyz status=200 duration_ms=91.8 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57458 - "GET /readyz HTTP/1.1" 200 OK
+request_id=0115fd77-ca84-44da-931b-9705237ee068 method=POST path=/api/predict-keypoints status=200 duration_ms=566.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=37a1401e-bed9-4271-a8e8-a0f3d65e9c8e method=POST path=/api/predict-keypoints status=200 duration_ms=708.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b4f6db34-f847-4817-a39d-66c3203fb984 method=POST path=/api/predict-keypoints status=200 duration_ms=555.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.9 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=882892e9-e9c5-4c72-b431-20592fa0117c method=POST path=/api/predict-keypoints status=200 duration_ms=390.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1b549939-e07b-4f5a-8381-99abdccf9dcc method=POST path=/api/predict-keypoints status=200 duration_ms=494.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=20ffbcd9-27e9-4772-8aee-1e46ae824612 method=POST path=/api/predict-keypoints status=200 duration_ms=736.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=18.1 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=79843f58-e9f6-4056-9063-66c1501159d6 method=POST path=/api/predict-keypoints status=200 duration_ms=697.7 model_version=lstm_150.pt error_type=- preprocess_ms=12.5 infer_ms=20.2 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f1523796-59a7-4e4c-88a3-a719bd40dea0 method=POST path=/api/predict-keypoints status=200 duration_ms=704.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6f8eb227-5f83-4999-b5fe-844e3ea49806 method=POST path=/api/predict-keypoints status=200 duration_ms=304.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=18.2 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c8d54660-f9ed-4336-986d-fd78d9ec74d8 method=POST path=/api/predict-keypoints status=200 duration_ms=351.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7370387b-1f67-4f8d-919c-b5e10a189275 method=POST path=/api/predict-keypoints status=200 duration_ms=402.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=18.2 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=860b5ac2-db52-4c40-981b-3ef4a918ddbb method=POST path=/api/predict-keypoints status=200 duration_ms=319.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.4 infer_ms=18.6 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9b5d8968-8af5-4201-aa09-44a86e33703f method=POST path=/api/predict-keypoints status=200 duration_ms=625.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=042d8f43-db14-4f0c-b850-ec5e2b7f0116 method=POST path=/api/predict-keypoints status=200 duration_ms=626.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=18.7 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a3e09292-74a3-418f-8183-f2b2ced3638c method=POST path=/api/predict-keypoints status=200 duration_ms=626.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=17.9 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c4752e28-4ad5-44e8-90bb-80423aa4a9d2 method=POST path=/api/predict-keypoints status=200 duration_ms=410.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=99dd22d5-90f6-409c-aa1d-7a3529e8a4c1 method=POST path=/api/predict-keypoints status=200 duration_ms=410.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5cff7170-e644-4e9b-8c64-e5c46d925723 method=POST path=/api/predict-keypoints status=200 duration_ms=459.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e47a9c88-a28d-4262-a02f-abfe28da0ce2 method=POST path=/api/predict-keypoints status=200 duration_ms=460.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.7 infer_ms=18.1 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6d48b60b-e50e-4280-acf4-33de237df926 method=POST path=/api/predict-keypoints status=200 duration_ms=460.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.2 infer_ms=19.8 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=868191d7-8e3a-4c20-ad6d-5d7b2ca5ebf3 method=POST path=/api/predict-keypoints status=200 duration_ms=765.6 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6cf7464f-1dca-474b-b478-68913383d9a9 method=POST path=/api/predict-keypoints status=200 duration_ms=515.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=79841119-44b1-4e6d-9871-1dd713395502 method=POST path=/api/predict-keypoints status=200 duration_ms=542.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=19.0 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dd046fc6-2253-4d2f-9d01-969fe8e819af method=POST path=/api/predict-keypoints status=200 duration_ms=543.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=dac88642-6338-4e0c-9088-2ebe842aba42 method=POST path=/api/predict-keypoints status=200 duration_ms=543.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=19.6 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=44f91c6d-2e39-4d87-acac-ef2da191aa5c method=POST path=/api/predict-keypoints status=200 duration_ms=543.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=833663a2-a7ea-4dd4-8887-78a83b8c9a98 method=POST path=/api/predict-keypoints status=200 duration_ms=591.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=b88fd1b4-d41a-4d01-a5e9-7f7129aa47c7 method=POST path=/api/predict-keypoints status=200 duration_ms=435.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f29479d0-4080-467d-99a0-ce783413db90 method=POST path=/api/predict-keypoints status=200 duration_ms=435.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=0c074aa7-0950-48b6-8fa3-4bb778eaaf9f method=POST path=/api/predict-keypoints status=200 duration_ms=435.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=00e1ddf3-5e3c-42e6-b63a-1382c65368e8 method=POST path=/api/predict-keypoints status=200 duration_ms=435.8 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=738f48f6-a964-4ee4-b66b-a77b3430a03e method=POST path=/api/predict-keypoints status=200 duration_ms=435.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=880b535c-598e-42dc-9998-14942f950777 method=POST path=/api/predict-keypoints status=200 duration_ms=510.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=9e07ac7b-a611-46d3-adef-c143120e4e85 method=POST path=/api/predict-keypoints status=200 duration_ms=511.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1cc6d220-4e38-4e78-afd4-763c513ff0d8 method=POST path=/api/predict-keypoints status=200 duration_ms=511.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=19.1 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=14feeca5-07af-4e09-b653-6bbdd00ae24d method=POST path=/api/predict-keypoints status=200 duration_ms=511.3 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=26.2 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e3e7df18-3e18-4df5-b829-59e9099af13f method=GET path=/healthz status=200 duration_ms=8.7 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:35098 - "GET /healthz HTTP/1.1" 200 OK
+request_id=bd7a41ab-ec90-4379-a10b-9d136b6372d7 method=POST path=/api/predict-keypoints status=200 duration_ms=569.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=20b70107-ac93-4d23-a533-cb295205fcef method=POST path=/api/predict-keypoints status=200 duration_ms=400.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=da371b08-e34d-422e-b462-5c64b94f8673 method=POST path=/api/predict-keypoints status=200 duration_ms=400.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c1cc9dcd-49c6-4f3c-afd4-677eeea52c1d method=POST path=/api/predict-keypoints status=200 duration_ms=401.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6f422c0b-5cca-4991-9b34-bf2a3061e6e7 method=POST path=/api/predict-keypoints status=200 duration_ms=401.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.7 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1a7c1cce-90e5-48c1-a3c3-5d8cb00da8ea method=POST path=/api/predict-keypoints status=200 duration_ms=457.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=18.7 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8a672c1d-6870-4b9c-bcde-74efa6766dce method=POST path=/api/predict-keypoints status=200 duration_ms=351.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=46278217-1f08-4ad3-8f6c-8d2444151837 method=POST path=/api/predict-keypoints status=200 duration_ms=352.0 model_version=lstm_150.pt error_type=- preprocess_ms=9.9 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=7a9868d7-4635-4db5-925a-50803945c88f method=POST path=/api/predict-keypoints status=200 duration_ms=352.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=19.8 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=20e29570-562a-4783-987e-b492e78583f0 method=POST path=/api/predict-keypoints status=200 duration_ms=403.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6cc6e2fb-7ceb-45fc-872d-469eb544d8c8 method=POST path=/api/predict-keypoints status=200 duration_ms=457.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=20.8 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=2a625900-45aa-4f85-a0b1-f6337bdf66e2 method=POST path=/api/predict-keypoints status=200 duration_ms=338.8 model_version=lstm_150.pt error_type=- preprocess_ms=9.2 infer_ms=17.5 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=389339dc-bcee-49ee-9734-69828cad6e0f method=POST path=/api/predict-keypoints status=200 duration_ms=339.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=e23b1c71-024d-410a-846e-907cf684c9ad method=POST path=/api/predict-keypoints status=200 duration_ms=391.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.5 infer_ms=18.4 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f4c2f850-8b64-4e31-ab44-1c2ef1db40e3 method=GET path=/readyz status=200 duration_ms=51.5 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:35102 - "GET /readyz HTTP/1.1" 200 OK
+request_id=ee3481b9-eda3-4e75-b00c-58c22463c672 method=POST path=/api/predict-keypoints status=200 duration_ms=594.9 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=19.9 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f5198012-3abf-4b42-8292-07d21dd88b4b method=POST path=/api/predict-keypoints status=200 duration_ms=561.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=20.7 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f9984416-bc32-4591-9073-30f583fedea3 method=POST path=/api/predict-keypoints status=200 duration_ms=563.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.9 infer_ms=18.0 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=244b7015-1237-49b1-b7a2-6e011ce77ec5 method=POST path=/api/predict-keypoints status=200 duration_ms=563.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c83f35b2-2d37-4d47-8ce9-5b7ad1dc39d1 method=POST path=/api/predict-keypoints status=200 duration_ms=404.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=406015db-1e81-4b5e-b220-d9a1c320a0a0 method=POST path=/api/predict-keypoints status=200 duration_ms=609.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=beeb9b38-6c41-4e3a-80b9-3fd97878988e method=POST path=/api/predict-keypoints status=200 duration_ms=818.0 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=18.8 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1d672b92-a1f6-4180-9db3-de7a4949a527 method=POST path=/api/predict-keypoints status=200 duration_ms=974.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=25.0 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=1dc1fd92-eb15-4665-81b4-8449398ad46e method=POST path=/api/predict-keypoints status=200 duration_ms=974.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=bb1273f7-39ca-4a8d-ab0f-edb47b92eac3 method=POST path=/api/predict-keypoints status=200 duration_ms=670.6 model_version=lstm_150.pt error_type=- preprocess_ms=8.2 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=27e5a36e-7c9d-4ee6-a3f3-65355cd70a2d method=POST path=/api/predict-keypoints status=200 duration_ms=670.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=81168530-ac1c-4f70-a2c1-3614f7c93c91 method=POST path=/api/predict-keypoints status=200 duration_ms=508.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a3b46aa9-2789-4159-abc8-4f43e02dd2f5 method=POST path=/api/predict-keypoints status=200 duration_ms=508.5 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=17.6 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=18b15f53-86e5-481d-bd8b-3a9c3271a36b method=POST path=/api/predict-keypoints status=200 duration_ms=508.7 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.8 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=25d1742e-3782-418b-950b-3ed5f8f63bf7 method=POST path=/api/predict-keypoints status=200 duration_ms=448.8 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=18.3 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=de64272f-3651-498a-b096-e0f16328722f method=POST path=/api/predict-keypoints status=200 duration_ms=449.2 model_version=lstm_150.pt error_type=- preprocess_ms=9.2 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=3b8f5d88-9981-4522-9d63-634e5e451d5f method=POST path=/api/predict-keypoints status=200 duration_ms=449.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=18.4 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=38de4782-b908-4792-8f2f-b73d14b69101 method=POST path=/api/predict-keypoints status=200 duration_ms=546.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.9 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=a6c980f0-1466-4570-bc09-1b23ea8203f7 method=POST path=/api/predict-keypoints status=200 duration_ms=546.6 model_version=lstm_150.pt error_type=- preprocess_ms=12.7 infer_ms=17.3 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8e0298af-ee9e-4ced-a4fb-7da2a2ff3582 method=POST path=/api/predict-keypoints status=200 duration_ms=546.8 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=6f9c70db-c09d-4644-bf3f-c4144d3951d6 method=POST path=/api/predict-keypoints status=200 duration_ms=546.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=00104489-6ce5-40c2-a997-5296fc7a7f5e method=POST path=/api/predict-keypoints status=200 duration_ms=546.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.8 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=521f8eac-eb5c-4dad-8613-af30ab091fad method=POST path=/api/predict-keypoints status=200 duration_ms=599.9 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.0 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=8a9bd012-a7e1-495a-b7fe-87db680b1b8a method=POST path=/api/predict-keypoints status=200 duration_ms=648.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=4c7f4b21-01e2-411a-a314-83370c7e039f method=POST path=/api/predict-keypoints status=200 duration_ms=383.2 model_version=lstm_150.pt error_type=- preprocess_ms=8.6 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f087c924-3204-4f2a-bbcc-bbfdd9410893 method=POST path=/api/predict-keypoints status=200 duration_ms=384.5 model_version=lstm_150.pt error_type=- preprocess_ms=9.6 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fe216541-c646-4daa-97f4-5e196e0ede48 method=POST path=/api/predict-keypoints status=200 duration_ms=384.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.0 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c925a096-1a36-4f35-8242-6cdd2d6b14a8 method=POST path=/api/predict-keypoints status=200 duration_ms=101.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.7 infer_ms=18.0 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=da91dedf-418d-425a-b594-56d330723b50 method=POST path=/api/predict-keypoints status=200 duration_ms=101.7 model_version=lstm_150.pt error_type=- preprocess_ms=9.1 infer_ms=17.4 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=55ebabfc-ef3c-4232-9b8a-7182ef790835 method=POST path=/api/predict-keypoints status=200 duration_ms=301.0 model_version=lstm_150.pt error_type=- preprocess_ms=9.2 infer_ms=19.0 serialize_ms=0.1
+INFO:     127.0.0.1:36892 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=cb64b9d6-31c8-4a5b-b7f8-dfd8fd0d7be4 method=POST path=/api/predict-keypoints status=200 duration_ms=343.5 model_version=lstm_150.pt error_type=- preprocess_ms=11.7 infer_ms=17.7 serialize_ms=0.1
+INFO:     127.0.0.1:36938 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=41060458-a50f-4dc1-8d47-45c2c3c0a3c2 method=POST path=/api/predict-keypoints status=200 duration_ms=582.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:36870 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=fedc87b6-933d-4d3b-a852-89c7caa863f2 method=POST path=/api/predict-keypoints status=200 duration_ms=490.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:36948 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=f5d672c0-b06d-4e37-97e5-0f3a1874405c method=POST path=/api/predict-keypoints status=200 duration_ms=536.4 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36954 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=817e24ab-4724-4715-802f-3707a88b3bae method=POST path=/api/predict-keypoints status=200 duration_ms=383.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.1 infer_ms=16.8 serialize_ms=0.1
+INFO:     127.0.0.1:36908 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=108df16b-4b14-4c88-865a-4fabe0b440c2 method=POST path=/api/predict-keypoints status=200 duration_ms=861.0 model_version=lstm_150.pt error_type=- preprocess_ms=8.0 infer_ms=16.6 serialize_ms=0.1
+INFO:     127.0.0.1:36874 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=c49ee825-90a4-4967-8aba-78ce4ab7edfc method=POST path=/api/predict-keypoints status=200 duration_ms=861.3 model_version=lstm_150.pt error_type=- preprocess_ms=8.5 infer_ms=17.2 serialize_ms=0.1
+INFO:     127.0.0.1:36916 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=d06dceba-857e-485d-a325-315adb625809 method=POST path=/api/predict-keypoints status=200 duration_ms=810.8 model_version=lstm_150.pt error_type=- preprocess_ms=8.3 infer_ms=17.1 serialize_ms=0.1
+INFO:     127.0.0.1:36918 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=5a0f60a6-7d75-457e-8829-2318c334e112 method=POST path=/api/predict-keypoints status=200 duration_ms=811.1 model_version=lstm_150.pt error_type=- preprocess_ms=8.4 infer_ms=18.5 serialize_ms=0.1
+INFO:     127.0.0.1:36882 - "POST /api/predict-keypoints HTTP/1.1" 200 OK
+request_id=96bf0fa7-d2b1-4a62-ac91-e70c53989136 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:35118 - "GET /readyz HTTP/1.1" 200 OK
+request_id=ba62e12e-42fc-48fc-be6f-35ba24e1fd20 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46546 - "GET /healthz HTTP/1.1" 200 OK
+request_id=2caae337-0449-4636-8c6e-4211b6d8db47 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46548 - "GET /readyz HTTP/1.1" 200 OK
+request_id=f648b290-2faf-45ea-b20d-5607c09aeb6f method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:46556 - "GET /readyz HTTP/1.1" 200 OK
+request_id=4ccbf641-6c70-4914-a85b-a9c28f6b72ae method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51098 - "GET /healthz HTTP/1.1" 200 OK
+request_id=288a153d-92cd-418c-beb4-686e2bb8d843 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51104 - "GET /readyz HTTP/1.1" 200 OK
+request_id=a8278cf8-cacd-4f22-945d-e49c3fcd0572 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51108 - "GET /readyz HTTP/1.1" 200 OK
+request_id=0ae53158-5d00-4032-a84c-6be316644d50 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:59652 - "GET /healthz HTTP/1.1" 200 OK
+request_id=907a6558-763a-4e6a-b817-e7e7470f4880 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:59660 - "GET /readyz HTTP/1.1" 200 OK
+request_id=6602ede1-da87-4346-bcda-a33746c96dbb method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:59664 - "GET /readyz HTTP/1.1" 200 OK
+request_id=6538a3e8-40e1-4da1-814f-efdd492e94a9 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:35722 - "GET /healthz HTTP/1.1" 200 OK
+request_id=f29e8727-4f24-49dc-9bd1-592586ce3312 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:35738 - "GET /readyz HTTP/1.1" 200 OK
+request_id=ba5233b6-0e5c-436b-bb60-2eaccf0617c8 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:35750 - "GET /readyz HTTP/1.1" 200 OK
+request_id=5d0d5409-e251-4e5b-a165-57ad726297cd method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:55460 - "GET /healthz HTTP/1.1" 200 OK
+request_id=63c49b45-269c-46b9-ba4a-df5a9d0b54a5 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:55476 - "GET /readyz HTTP/1.1" 200 OK
+request_id=216758ae-ab1e-4e2f-8731-59f9c2fb70af method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:55480 - "GET /readyz HTTP/1.1" 200 OK
+request_id=87e18ef9-6821-4fef-9510-90f448082634 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53350 - "GET /healthz HTTP/1.1" 200 OK
+request_id=4b929294-f938-495d-98f2-0f41d612821f method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53356 - "GET /readyz HTTP/1.1" 200 OK
+request_id=69200c19-ec90-4c27-b534-18624f618013 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:53372 - "GET /readyz HTTP/1.1" 200 OK
+request_id=2ed3361a-d7d3-496b-a0a1-b2bed40cf172 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57152 - "GET /healthz HTTP/1.1" 200 OK
+request_id=17c209d7-d8c5-4ffc-9702-527f71e90f51 method=GET path=/readyz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57154 - "GET /readyz HTTP/1.1" 200 OK
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796745303.936994     443 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796745303.993283     443 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796745303.997282     444 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796745303.998905     443 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796745304.017321     444 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796745304.019253     443 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796745304.022563     444 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796745304.029732     443 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+request_id=4157d70a-3866-4ace-aa3f-921e4231db90 method=POST path=/api/predict status=200 duration_ms=524.6 model_version=lstm_150.pt error_type=- upload_ms=0.0 read_ms=0.2 decode_open_ms=80.2 decode_ms=24.0 mediapipe_ms=270.4 preprocess_ms=7.6 infer_ms=16.4 serialize_ms=0.1
+INFO:     127.0.0.1:45246 - "POST /api/predict HTTP/1.1" 200 OK
+request_id=12c5ce09-bff1-4282-843c-6f63a4dba478 method=POST path=/api/predict status=200 duration_ms=169.0 model_version=lstm_150.pt error_type=- upload_ms=0.0 read_ms=0.2 decode_open_ms=0.4 decode_ms=2.2 mediapipe_ms=130.4 preprocess_ms=7.6 infer_ms=20.9 serialize_ms=0.1
+INFO:     127.0.0.1:45246 - "POST /api/predict HTTP/1.1" 200 OK
+request_id=160e63ff-db3d-4059-a5f8-4535b131fb83 method=POST path=/api/predict status=200 duration_ms=172.5 model_version=lstm_150.pt error_type=- upload_ms=0.0 read_ms=0.2 decode_open_ms=0.4 decode_ms=2.3 mediapipe_ms=138.7 preprocess_ms=7.5 infer_ms=16.1 serialize_ms=0.1
+INFO:     127.0.0.1:45246 - "POST /api/predict HTTP/1.1" 200 OK
+request_id=fa6100ae-70ed-4eed-baf9-61a460104010 method=POST path=/api/predict status=200 duration_ms=170.7 model_version=lstm_150.pt error_type=- upload_ms=0.0 read_ms=0.2 decode_open_ms=0.5 decode_ms=2.3 mediapipe_ms=133.5 preprocess_ms=7.8 infer_ms=16.7 serialize_ms=0.1
+INFO:     127.0.0.1:45246 - "POST /api/predict HTTP/1.1" 200 OK
+request_id=00606eed-b030-4929-a0fb-a61fa3d5021d method=POST path=/api/predict status=200 duration_ms=175.5 model_version=lstm_150.pt error_type=- upload_ms=0.0 read_ms=0.2 decode_open_ms=0.5 decode_ms=2.3 mediapipe_ms=142.1 preprocess_ms=7.6 infer_ms=16.0 serialize_ms=0.1
+INFO:     127.0.0.1:45246 - "POST /api/predict HTTP/1.1" 200 OK
+request_id=e2d49944-4c5e-4204-98ac-f64ca592e732 method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:57168 - "GET /readyz HTTP/1.1" 200 OK
+request_id=8bfe8322-e9d0-4cc1-9bae-0b307d3e6289 method=GET path=/healthz status=200 duration_ms=0.3 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51502 - "GET /healthz HTTP/1.1" 200 OK
+request_id=d1ee609e-4165-4026-b057-57c54f9b156b method=GET path=/readyz status=200 duration_ms=0.4 model_version=lstm_150.pt error_type=-
+INFO:     10.20.10.142:51514 - "GET /readyz HTTP/1.1" 200 OK

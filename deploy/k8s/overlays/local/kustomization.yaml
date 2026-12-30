@@ -1,0 +1,28 @@
+# kind version of staging: same namespace and Deployments, no ALB, WAF or IAM roles.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: visign
+resources:
+  - namespace.yaml
+  - ../../base
+  - hpa.yaml
+# local-up.sh replaces the tag with the running digest, so re-applying never undoes a Jenkins deploy.
+images:
+  - {name: visign-web, newName: visign-registry:5000/visign-web, newTag: set-by-local-up}
+  - {name: visign-model, newName: visign-registry:5000/visign-model, newTag: set-by-local-up}
+patches:
+  - patch: |-
+      $patch: delete
+      apiVersion: networking.k8s.io/v1
+      kind: Ingress
+      metadata: {name: visign}
+  - target: {kind: Service, name: web}
+    patch: |-
+      - {op: add, path: /spec/type, value: NodePort}
+      - {op: add, path: /spec/ports/0/nodePort, value: 30088}
+  - target: {kind: Deployment, name: model-api}   # a new image can take minutes to unpack on a laptop
+    patch: |-
+      - {op: replace, path: /spec/progressDeadlineSeconds, value: 600}
+  - target: {kind: Deployment, name: web}
+    patch: |-
+      - {op: add, path: /spec/template/spec/containers/0/env/-, value: {name: MODEL_MOCK_FALLBACK, value: "false"}}

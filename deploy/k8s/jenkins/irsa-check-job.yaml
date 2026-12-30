@@ -18,6 +18,6 @@ spec:
             - |
               set -eu
               aws sts get-caller-identity --query Arn --output text
-              aws ecr describe-repositories --region ap-southeast-2 \
+              aws ecr describe-repositories --region us-east-2 \
                 --repository-names visign-web visign-model \
                 --query 'repositories[].repositoryName' --output text

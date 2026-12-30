@@ -40,6 +40,8 @@ spec:
   ingress:
     - from:
         - podSelector: {matchLabels: {app: web}}
+        - podSelector: {matchLabels: {app: loadtest}}
+        - namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: monitoring}}
       ports: [{port: 8000}]
   egress:
     - to:

@@ -1,0 +1,33 @@
+# Baseline "traditional API": ONE fixed instance + the same monitoring stack.
+# Resource limits equal one K8s pod's limits, so benchmarks are comparable.
+#   cd deploy && docker compose up -d
+#   API http://localhost:8000  Prometheus http://localhost:9090  Grafana http://localhost:3001 (admin/admin)
+services:
+  model-api:
+    image: visign-model:local
+    ports: ["8000:8000"]
+    environment:
+      ENABLE_WEB_UI: "true"
+      TORCH_NUM_THREADS: "1"
+    deploy:
+      resources:
+        limits: {cpus: "1", memory: 1536M}
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    ports: ["9090:9090"]
+    volumes:
+      - ./monitoring/prometheus-compose.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/alert-rules.yml:/etc/prometheus/alert-rules.yml:ro
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.retention.time=7d"]
+
+  grafana:
+    image: grafana/grafana:12.1.0
+    ports: ["3001:3000"]
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+    volumes:
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro

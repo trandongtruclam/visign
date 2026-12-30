@@ -1,0 +1,30 @@
+# Local stand-ins for S3, ECR and RDS. They live outside the cluster, on the kind network,
+# so deleting the cluster keeps the dataset, model registry, images and database.
+name: visign-local
+services:
+  s3:
+    image: chrislusf/seaweedfs:3.97
+    container_name: visign-s3
+    command: server -s3 -dir=/data -ip=visign-s3 -ip.bind=0.0.0.0 -volume.max=50
+    restart: unless-stopped
+    ports: ["127.0.0.1:8333:8333"]
+    volumes: ["s3:/data"]
+    networks: [kind]
+  registry:
+    image: registry:2
+    container_name: visign-registry
+    restart: unless-stopped
+    ports: ["127.0.0.1:5001:5000"]
+    volumes: ["registry:/var/lib/registry"]
+    networks: [kind]
+  db:
+    image: postgres:16-alpine
+    container_name: visign-db
+    restart: unless-stopped
+    environment: {POSTGRES_USER: visign, POSTGRES_PASSWORD: visign, POSTGRES_DB: visign}   # reachable from this machine only
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["db:/var/lib/postgresql/data"]
+    networks: [kind]
+volumes: {s3: {}, registry: {}, db: {}}
+networks:
+  kind: {external: true}

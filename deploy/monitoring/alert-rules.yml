@@ -1,0 +1,99 @@
+groups:
+  - name: visign-service
+    rules:
+      - alert: VisignHighP95Latency
+        expr: |
+          histogram_quantile(0.95, sum by (le) (rate(visign_http_request_duration_seconds_bucket{route=~"/api/predict.*"}[5m]))) > 2
+        for: 5m
+        labels: {severity: warning}
+        annotations:
+          summary: "p95 latency of predict > 2s (SLO) for 5m"
+
+      - alert: VisignHighErrorRate
+        expr: |
+          sum(rate(visign_http_requests_total{status=~"5.."}[5m]))
+            / clamp_min(sum(rate(visign_http_requests_total[5m])), 1e-9) > 0.05
+        for: 5m
+        labels: {severity: critical}
+        annotations:
+          summary: "5xx error rate > 5%"
+
+      - alert: VisignHighRejectRate
+        expr: |
+          sum(rate(visign_input_rejected_total[10m]))
+            / clamp_min(sum(rate(visign_http_requests_total{route=~"/api/predict.*"}[10m])), 1e-9) > 0.2
+        for: 10m
+        labels: {severity: warning}
+        annotations:
+          summary: "> 20% of inputs rejected (client bug or contract change?)"
+
+      - alert: VisignModelNotLoaded
+        expr: min(visign_model_loaded) == 0
+        for: 2m
+        labels: {severity: critical}
+        annotations:
+          summary: "an instance is running without a loaded model"
+
+      - alert: VisignMixedModelVersions
+        expr: count(count by (model_version) (visign_model_info)) > 1
+        for: 15m
+        labels: {severity: warning}
+        annotations:
+          summary: "more than one model version served for 15m (stuck rollout?)"
+
+      - alert: VisignInstanceDown
+        expr: up{job="model-api"} == 0
+        for: 1m
+        labels: {severity: critical}
+        annotations:
+          summary: "model-api target {{ $labels.instance }} down"
+
+      - alert: VisignFrequentRestarts
+        expr: changes(process_start_time_seconds{job="model-api"}[15m]) > 2
+        labels: {severity: warning}
+        annotations:
+          summary: "model-api restarted > 2 times in 15m"
+
+      - alert: VisignCpuSaturation
+        expr: rate(process_cpu_seconds_total{job="model-api"}[5m]) > 0.9
+        for: 5m
+        labels: {severity: warning}
+        annotations:
+          summary: "instance near its 1-CPU limit"
+
+      - alert: VisignMemorySaturation
+        expr: process_resident_memory_bytes{job="model-api"} > 1.3 * 1024 * 1024 * 1024
+        for: 5m
+        labels: {severity: warning}
+        annotations:
+          summary: "RSS > 1.3GiB (limit 1.5GiB): OOMKill risk"
+
+  - name: visign-drift
+    # Drift alerts are signals to investigate, not proof of model degradation (no ground-truth labels online).
+    rules:
+      - alert: VisignConfidenceDrop
+        expr: |
+          sum(rate(visign_prediction_confidence_sum[1h])) / clamp_min(sum(rate(visign_prediction_confidence_count[1h])), 1e-9) < 0.5
+        for: 30m
+        labels: {severity: info}
+        annotations:
+          summary: "mean top-1 confidence < 0.5 over 1h (possible data drift)"
+
+      - alert: VisignLowHandPresence
+        expr: |
+          sum(rate(visign_input_hand_presence_ratio_sum[1h])) / clamp_min(sum(rate(visign_input_hand_presence_ratio_count[1h])), 1e-9) < 0.5
+        for: 30m
+        labels: {severity: info}
+        annotations:
+          summary: "hands detected in < 50% of frames (camera/framing drift vs training data)"
+
+      # Data for retraining: these signs need more clips, or the lesson video is unclear.
+      - alert: VisignSignLowAccuracy
+        expr: |
+          sum by (sign) (increase(visign_sign_attempts_total{outcome="correct"}[1d]))
+            / sum by (sign) (increase(visign_sign_attempts_total[1d])) < 0.4
+          and sum by (sign) (increase(visign_sign_attempts_total[1d])) >= 20
+        for: 30m
+        labels: {severity: info}
+        annotations:
+          summary: "sign '{{ $labels.sign }}' recognised in {{ $value | humanizePercentage }} of attempts over 24h"

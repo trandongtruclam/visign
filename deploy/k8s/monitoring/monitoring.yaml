@@ -62,6 +62,40 @@ spec:
 apiVersion: apps/v1
 kind: Deployment
 metadata:
+  name: alertmanager
+  namespace: monitoring
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: alertmanager}}
+  template:
+    metadata: {labels: {app: alertmanager}}
+    spec:
+      containers:
+        - name: alertmanager
+          image: prom/alertmanager:v0.28.1
+          args: ["--config.file=/etc/alertmanager/alertmanager.yml"]
+          ports: [{containerPort: 9093}]
+          resources:
+            requests: {cpu: 20m, memory: 64Mi}
+            limits: {cpu: 100m, memory: 128Mi}
+          volumeMounts:
+            - {name: config, mountPath: /etc/alertmanager}
+            - {name: discord, mountPath: /etc/alertmanager-discord}
+      volumes:
+        - {name: config, configMap: {name: alertmanager-config}}
+        # Without this secret alerts still show in the Alertmanager UI, they are just not sent.
+        - {name: discord, secret: {secretName: alertmanager-discord, optional: true}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: alertmanager, namespace: monitoring}
+spec:
+  selector: {app: alertmanager}
+  ports: [{port: 9093}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
   name: grafana
   namespace: monitoring
 spec:

@@ -499,9 +499,9 @@ export const Quiz = ({
         <div className="flex flex-1 items-center justify-center p-6">
           <SignDetection
             videoUrl={challenge.videoUrl || ""}
-            targetSign={challenge.question
-              .replace('Thực hiện Ký hiệu: "', "")
-              .replace('"', "")}
+            targetSign={
+              challenge.question.match(/"(.+)"/)?.[1] ?? challenge.question
+            }
             challengeId={challenge.id}
             onComplete={onSignDetectionComplete}
           />

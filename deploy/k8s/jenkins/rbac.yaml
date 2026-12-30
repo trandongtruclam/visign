@@ -9,7 +9,19 @@ rules:
   - apiGroups: ["apps"]
     resources: ["deployments"]
     resourceNames: ["web", "model-api"]
-    verbs: ["get", "patch", "update"]
+    verbs: ["get", "list", "watch", "patch", "update"]
+  # Smoke test runs inside the model-api pod.
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["get", "list"]
+  - apiGroups: [""]
+    resources: ["pods/exec"]
+    verbs: ["get", "create"]
+  # The web build reads the ALB hostname from the Ingress.
+  - apiGroups: ["networking.k8s.io"]
+    resources: ["ingresses"]
+    resourceNames: ["visign"]
+    verbs: ["get"]
 ---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: RoleBinding

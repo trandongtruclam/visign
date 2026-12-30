@@ -1,0 +1,42 @@
+# Jenkins on kind. Same chart and plugins as infra/aws/jenkins-values.yaml.tpl, but with a disk,
+# and with environment variables that point the Jenkinsfiles at the local services.
+serviceAccount: {create: true, name: jenkins}
+serviceAccountAgent: {create: false, name: jenkins}
+controller:
+  admin: {username: admin}
+  serviceType: ClusterIP
+  installLatestPlugins: false
+  additionalPlugins:
+    - pipeline-stage-step:322.vecffa_99f371c
+    - workflow-job:1546.v62a_c59c112dd
+    - pipeline-model-api:2.2277.v00573e73ddf1
+    - pipeline-model-definition:2.2277.v00573e73ddf1
+    - pipeline-model-extensions:2.2277.v00573e73ddf1
+  resources:
+    requests: {cpu: 200m, memory: 768Mi}
+    limits: {cpu: "2", memory: 1536Mi}
+  javaOpts: "-Xmx768m -Djenkins.install.runSetupWizard=false"
+  probes:
+    startupProbe: {failureThreshold: 60, periodSeconds: 10}
+  JCasC:
+    configScripts:
+      local-env: |
+        jenkins:
+          globalNodeProperties:
+            - envVars:
+                env:
+                  - {key: REGISTRY, value: "visign-registry:5000"}
+                  - {key: KANIKO_FLAGS, value: "--insecure"}
+                  - {key: ARTIFACTS, value: "visign-artifacts"}
+                  - {key: AWS_ENDPOINT_URL, value: "http://visign-s3:8333"}
+                  - {key: AWS_ACCESS_KEY_ID, value: "local"}
+                  - {key: AWS_SECRET_ACCESS_KEY, value: "local"}
+                  - {key: APP_URL, value: "http://localhost:8088"}
+                  - {key: CLERK_PUBLISHABLE_KEY, value: "CLERK_PUBLISHABLE_KEY_FROM_ENV"}
+persistence: {enabled: true, size: 8Gi}
+agent:
+  enabled: true
+  serviceAccount: jenkins
+  resources:
+    requests: {cpu: 100m, memory: 256Mi}
+    limits: {cpu: 500m, memory: 512Mi}

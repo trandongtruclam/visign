@@ -1,0 +1,12 @@
+# One node on purpose: more nodes on one machine add no capacity, and each would unpack the model image again.
+# Web is published on http://localhost:8088.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+containerdConfigPatches:
+  - |-
+    [plugins."io.containerd.grpc.v1.cri".registry]
+      config_path = "/etc/containerd/certs.d"
+nodes:
+  - role: control-plane
+    extraPortMappings:
+      - {containerPort: 30088, hostPort: 8088, listenAddress: "127.0.0.1"}

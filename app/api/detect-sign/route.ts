@@ -12,13 +12,15 @@ const MOCK_FALLBACK = process.env.MODEL_MOCK_FALLBACK === "true";
 
 type Prediction = { label: string; probability: number };
 
-// Normalize signs for comparison (remove accents, lowercase, trim)
+// Normalize signs for comparison (remove accents, lowercase, trim).
+// Model labels are file names, so "là gì?" is stored as "là gì_".
 const normalizeSign = (sign: string) =>
   sign
     .toLowerCase()
     .normalize("NFD")
     .replace(/[̀-ͯ]/g, "")
     .replace(/đ/g, "d")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 
 export async function POST(req: NextRequest) {
@@ -46,6 +48,8 @@ export async function POST(req: NextRequest) {
     // Create FormData for FastAPI server
     const modelFormData = new FormData();
     modelFormData.append("file", video, "video.webm");
+    // Only used for per-sign accuracy metrics.
+    modelFormData.append("target_sign", targetSign);
 
     const response = await fetch(`${MODEL_SERVER_URL}/api/predict`, {
       method: "POST",

@@ -7,13 +7,14 @@ resources:
   - ../../base
   - hpa.yaml
   - network-policy.yaml
+# staging-up.sh replaces the tag with the running digest, so re-applying never undoes a Jenkins deploy.
 images:
   - name: visign-web
-    newName: 121728644258.dkr.ecr.ap-southeast-2.amazonaws.com/visign-web
-    digest: sha256:6d262e2d836568658bc397b0f918f1c4eae281e6a56ca9334127a185c7604a7d
+    newName: 569486437992.dkr.ecr.us-east-2.amazonaws.com/visign-web
+    newTag: set-by-staging-up
   - name: visign-model
-    newName: 121728644258.dkr.ecr.ap-southeast-2.amazonaws.com/visign-model
-    digest: sha256:918fa1fa54e1371d5432ddc790bb566ebfa482f22d9c402fa046386629ad10c2
+    newName: 569486437992.dkr.ecr.us-east-2.amazonaws.com/visign-model
+    newTag: set-by-staging-up
 patches:
   - target:
       kind: ServiceAccount
